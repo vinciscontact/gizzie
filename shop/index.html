@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Store · Gizze Gaming Arena · Controllers, Headsets &amp; Accessories</title>
+<meta name="description" content="Shop gaming controllers, headsets and accessories from Gizze Gaming Arena, Chennai. Pay by UPI or cash on delivery." />
+<meta name="theme-color" content="#07020f" />
+<link rel="icon" type="image/png" href="../assets/logo-mark.png" />
+<link rel="preconnect" href="https://api.fontshare.com" />
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../css/style.css" />
+<link rel="stylesheet" href="../css/shop.css" />
+</head>
+<body class="store">
+
+<header class="nav" id="nav">
+  <a href="../" class="nav__logo" aria-label="Gizze Gaming Arena home">
+    <img src="../assets/logo.png" alt="Gizze Gaming Arena" width="1124" height="394" />
+  </a>
+  <nav class="nav__links" aria-label="Primary">
+    <a href="../#arena">Arena</a>
+    <a href="../#pricing">Pricing</a>
+    <a href="../#prebook">Prebook</a>
+    <a href="./" class="is-active" aria-current="page">Store</a>
+    <a href="../#visit">Visit</a>
+  </nav>
+  <div class="nav__actions">
+    <a href="../admin/" class="lock" aria-label="Staff login" title="Staff login">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+    </a>
+    <button class="cart-btn" data-open-cart aria-label="Open cart">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></svg>
+      <span class="cart-badge" data-cart-count hidden>0</span>
+    </button>
+    <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <nav aria-label="Mobile">
+    <a href="../#arena"><small>01</small>Arena</a>
+    <a href="../#pricing"><small>02</small>Pricing</a>
+    <a href="../#prebook"><small>03</small>Prebook</a>
+    <a href="./"><small>04</small>Store</a>
+    <a href="../#visit"><small>05</small>Visit</a>
+  </nav>
+  <div class="mobile-menu__foot">
+    <a href="tel:+918939307821">+91 89393 07821</a>
+    <a href="https://www.instagram.com/gizze.verse/" target="_blank" rel="noopener">@gizze.verse</a>
+  </div>
+</div>
+
+<main>
+  <section class="store-hero">
+    <div class="store-hero__grid" aria-hidden="true"></div>
+    <p class="eyebrow">Gizze store</p>
+    <h1 class="h2">Gear up. <span class="hl-y">Delivered.</span></h1>
+    <p class="lead">Controllers, headsets and accessories delivered across Chennai, plus snacks for pickup at the arena. Pay by UPI or cash on delivery.</p>
+    <div class="pay">
+      <span class="pay__chip">UPI</span><span class="pay__chip">Cash on delivery</span><span class="pay__chip">Pickup at arena</span>
+    </div>
+    <p class="sample-note" data-sample-note hidden>Preview catalog: products and prices shown are placeholders until the final list goes live.</p>
+  </section>
+
+  <div class="toolbar" id="toolbar">
+    <div class="chips" role="tablist" aria-label="Categories" data-cats></div>
+    <div class="toolbar__right">
+      <label class="search">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span class="sr-only">Search products</span>
+        <input type="search" placeholder="Search gear…" data-search autocomplete="off" />
+      </label>
+      <label class="sort">
+        <span class="sr-only">Sort</span>
+        <select data-sort>
+          <option value="featured">Featured</option>
+          <option value="price-asc">Price: low to high</option>
+          <option value="price-desc">Price: high to low</option>
+          <option value="name">Name A–Z</option>
+        </select>
+      </label>
+    </div>
+  </div>
+
+  <section class="products" aria-live="polite">
+    <p class="products__count" data-count></p>
+    <div class="grid" data-grid></div>
+    <div class="empty" data-empty hidden>
+      <svg viewBox="0 0 200 200" aria-hidden="true"><use href="#i-pad" /></svg>
+      <h2>No gear matches that.</h2>
+      <p>Try another search or category.</p>
+      <button class="btn btn--ghost btn--sm" data-reset>Show everything</button>
+    </div>
+  </section>
+</main>
+
+<footer class="footer footer--slim">
+  <div class="footer__bottom">
+    <span>© <span data-year>2026</span> Gizze Gaming Arena · 1, Armenian St, Mannadi, Chennai 600001</span>
+    <span class="footer__credit">
+      Designed by <span class="vincis">The Vincis</span>
+      <a href="../admin/" class="lock lock--sm" aria-label="Staff login" title="Staff login">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+      </a>
+    </span>
+  </div>
+</footer>
+
+<!-- Product quick view -->
+<dialog class="pmodal" data-pmodal aria-labelledby="pmTitle">
+  <button class="pmodal__close" data-close aria-label="Close">×</button>
+  <div class="pmodal__art" data-pm-art></div>
+  <div class="pmodal__body">
+    <p class="pmodal__cat" data-pm-cat></p>
+    <h2 id="pmTitle" class="pmodal__title" data-pm-title></h2>
+    <p class="pmodal__variant" data-pm-variant></p>
+    <div class="price-row" data-pm-price></div>
+    <p class="pmodal__desc" data-pm-desc></p>
+    <p class="pmodal__flag" data-pm-flag hidden></p>
+    <div class="pmodal__buy">
+      <div class="qty" data-pm-qty>
+        <button data-step="-1" aria-label="Decrease quantity">−</button>
+        <output data-qty-val>1</output>
+        <button data-step="1" aria-label="Increase quantity">+</button>
+      </div>
+      <button class="btn btn--hot" data-pm-add>Add to cart</button>
+    </div>
+    <p class="pmodal__stock" data-pm-stock></p>
+  </div>
+</dialog>
+
+<!-- Cart drawer -->
+<div class="drawer-scrim" data-close-cart hidden></div>
+<aside class="drawer" data-drawer aria-label="Cart" aria-hidden="true">
+  <header class="drawer__head">
+    <h2>Your cart</h2>
+    <button class="pmodal__close" data-close-cart aria-label="Close cart">×</button>
+  </header>
+  <div class="drawer__lines" data-lines></div>
+  <div class="drawer__empty" data-cart-empty>
+    <svg viewBox="0 0 200 200" aria-hidden="true"><use href="#i-head" /></svg>
+    <p>Your cart is empty.</p>
+    <button class="btn btn--ghost btn--sm" data-close-cart>Keep browsing</button>
+  </div>
+  <footer class="drawer__foot" data-cart-foot>
+    <p class="drawer__arena" data-arena-note hidden>Snacks &amp; drinks are for pickup at the arena, so this order will be set to pickup.</p>
+    <div class="drawer__sum"><span>Subtotal</span><b data-subtotal>₹0</b></div>
+    <a href="checkout.html" class="btn btn--hot btn--block">Checkout <span class="arrow">→</span></a>
+    <p class="drawer__pay">UPI · Cash on delivery · Pickup</p>
+  </footer>
+</aside>
+
+<a href="#" class="sticky-cta sticky-cta--cart" data-open-cart hidden>View cart · <span data-sticky-total>₹0</span></a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-pad" viewBox="0 0 200 200">
+    <path d="M58 62h84c22 0 34 14 40 38l10 42c4 18-14 30-28 18l-22-22H58l-22 22c-14 12-32 0-28-18l10-42c6-24 18-38 40-38Z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round" />
+    <path d="M62 92v28M48 106h28" stroke="currentColor" stroke-width="7" stroke-linecap="round" />
+    <circle cx="136" cy="94" r="6" fill="currentColor" /><circle cx="152" cy="108" r="6" fill="currentColor" /><circle cx="120" cy="108" r="6" fill="currentColor" /><circle cx="136" cy="122" r="6" fill="currentColor" />
+    <circle cx="84" cy="128" r="9" fill="none" stroke="currentColor" stroke-width="5" /><circle cx="116" cy="128" r="9" fill="none" stroke="currentColor" stroke-width="5" />
+  </symbol>
+  <symbol id="i-head" viewBox="0 0 200 200">
+    <path d="M40 120v-20a60 60 0 0 1 120 0v20" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" />
+    <rect x="28" y="110" width="30" height="50" rx="12" fill="none" stroke="currentColor" stroke-width="6" />
+    <rect x="142" y="110" width="30" height="50" rx="12" fill="none" stroke="currentColor" stroke-width="6" />
+    <path d="M58 150c0 14 14 20 30 20h10" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" />
+  </symbol>
+  <symbol id="i-bolt" viewBox="0 0 200 200">
+    <path d="M112 20 48 112h46l-10 68 68-96h-48Z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round" />
+  </symbol>
+  <symbol id="i-cup" viewBox="0 0 200 200">
+    <path d="M56 70h88l-10 104H66Z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round" />
+    <path d="M48 70h104M100 70l12-44 22-6" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M62 110h76" stroke="currentColor" stroke-width="4" opacity=".5" />
+  </symbol>
+</svg>
+
+<script src="../js/catalog.js"></script>
+<script src="../js/store.js"></script>
+<script src="../js/shop.js"></script>
+</body>
+</html>
