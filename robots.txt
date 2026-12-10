@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /arena/
+Disallow: /shop/checkout.html
+
+Sitemap: https://vinciscontact.github.io/gizzie/sitemap.xml

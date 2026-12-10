@@ -1,0 +1,21 @@
+# Gizze Gaming Arena
+
+> Gaming zone in Mannadi (George Town), Chennai, India with PS5, PS4 Pro, PS2 and VR stations. Customers book a slot online and pay at the arena by UPI or cash.
+
+- Address: 2nd Floor, 1st Armenian Street, Mannadi, Chennai 600001. About 400 m from Mannadi Metro.
+- Slot booking on WhatsApp: +91 73973 49924. Calls: +91 89393 07821. Instagram: @gizze.verse
+- Hours: 10 AM to 11 PM, every day.
+
+## Rates (group totals, Dec 2026)
+- PS5 and PS4 Pro, 30 min: 1 player ₹60, 2 players ₹100, 3 players ₹120, 4 players ₹120
+- PS5 and PS4 Pro, 1 hour: ₹100 / ₹150 / ₹210 / ₹240 for 1 / 2 / 3 / 4 players
+- PS5 and PS4 Pro, 2 hours: ₹200 / ₹300 / ₹420 / ₹480
+- PS5 and PS4 Pro, 3 hours: ₹299 / ₹400 / ₹540 / ₹599
+- PS4 Pro bonus time: +10 min on 1 hour, +15 min on 2 hours, +20 min on 3 hours
+- PS2: ₹69 per controller per hour
+- VR (1 player): ₹150 for 15 min, ₹249 for 30 min, ₹349 for 45 min
+
+## Pages
+- [Home and rate card](https://vinciscontact.github.io/gizzie/)
+- [Book a slot with live availability](https://vinciscontact.github.io/gizzie/book/)
+- [Store: controllers, headsets, accessories, delivered in Chennai](https://vinciscontact.github.io/gizzie/shop/)
