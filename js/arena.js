@@ -770,6 +770,18 @@
           <div class="pad"><button class="btn" type="submit">Save settings</button></div>
         </form>
 
+        <form class="card" data-game-form>
+          <header class="card__head"><h2>Neon Run offer</h2><span class="chip chip--${s.game_on ? "gold" : "muted"}">${s.game_on ? "On" : "Off"}</span></header>
+          <div class="grid2 pad">
+            <label class="check span2"><input type="checkbox" name="game_on" ${s.game_on ? "checked" : ""} /> Give a reward when a player beats the target score</label>
+            <label class="field span2"><span>Offer shown to the winner</span><input name="game_offer" maxlength="80" placeholder="10% off your next session" value="${esc(s.game_offer || "")}" /></label>
+            <label class="field"><span>Code</span><input name="game_code" maxlength="20" placeholder="NEON10" value="${esc(s.game_code || "")}" style="text-transform:uppercase" /><small>Players send this to you on WhatsApp. Change it to end an offer.</small></label>
+            <label class="field"><span>Target score</span><input name="game_target" type="number" min="50" max="5000" step="10" value="${+s.game_target || 200}" /><small>200 is beaten by most players in 1–3 tries. Raise it to make the offer rarer.</small></label>
+          </div>
+          <p class="muted small pad">The game is in the sunset section at the end of the home page. The code is visible to anyone who wins, so keep offers small and check it at the counter.</p>
+          <div class="pad"><button class="btn" type="submit">Save offer</button></div>
+        </form>
+
         <section class="card">
           <header class="card__head"><h2>Stations</h2><button class="btn btn--sm btn--ghost" type="button" data-add-st>+ Add</button></header>
           <div class="rows">${stations.map((x) => `
@@ -808,6 +820,16 @@
       ].map(([key, value]) => ({ key, value }));
       if (f.open_time.value >= f.close_time.value) return toast("Closing time must be after opening time", "error");
       try { await run(sb.from("settings").upsert(up)); toast("Settings saved"); } catch (err) { fail(err); }
+    };
+    $("[data-game-form]").onsubmit = async (e) => {
+      e.preventDefault();
+      const f = e.target;
+      const code = f.game_code.value.trim().toUpperCase().replace(/[^A-Z0-9-]/g, "");
+      const offer = f.game_offer.value.trim();
+      if (f.game_on.checked && (!code || !offer)) return toast("Add the offer and a code before switching it on", "error");
+      const up = [["game_on", f.game_on.checked], ["game_offer", offer], ["game_code", code],
+        ["game_target", Math.min(5000, Math.max(50, Math.round(+f.game_target.value || 200)))]].map(([key, value]) => ({ key, value }));
+      try { await run(sb.from("settings").upsert(up)); toast(f.game_on.checked ? "Offer is live" : "Offer saved (off)"); settings(); } catch (err) { fail(err); }
     };
     viewport.onclick = async (e) => {
       if (e.target.closest("[data-add-st]")) return stationSheet();

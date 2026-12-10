@@ -509,6 +509,7 @@
 <!-- ============ FINAL CTA ============ -->
 <section class="final">
   <canvas class="final__canvas synth" aria-hidden="true" data-horizon=".78" data-sun=".17"></canvas>
+  <canvas class="game" data-game hidden aria-label="Neon Run: steer left and right to dodge blocks and collect gold bolts"></canvas>
   <div class="final__in">
     <p class="eyebrow eyebrow--center" data-reveal>Player 1, ready?</p>
     <h2 class="final__title" data-reveal>Game night<br /><span class="gold">starts here.</span></h2>
@@ -519,6 +520,21 @@
       <a class="btn btn--ghost" data-wa>WhatsApp us</a>
     </div>
     <a class="final__call" href="tel:+918939307821" data-reveal>or call +91 89393 07821</a>
+    <button class="playbtn" type="button" data-game-start data-reveal>
+      <svg viewBox="0 0 32 22" aria-hidden="true"><path d="M8 2h16a7 7 0 0 1 6.8 5.4l1 4.6A5.2 5.2 0 0 1 22.6 15l-1.4-1.6H10.8L9.4 15A5.2 5.2 0 0 1 .2 12l1-4.6A7 7 0 0 1 8 2Z"/></svg>
+      <span><b>Press start</b><small>Play Neon Run<i data-game-teaser></i></small></span>
+    </button>
+  </div>
+
+  <div class="game-ui" data-game-ui hidden>
+    <div class="game-hud">
+      <span>Score <b data-g-score>0</b></span>
+      <span>Best <b data-g-best>0</b></span>
+      <span class="game-hud__goal" data-g-goal hidden>Target <b data-g-target>200</b></span>
+      <button type="button" class="game-hud__x" data-g-exit aria-label="Exit game">✕</button>
+    </div>
+    <div class="game-card" data-g-card role="dialog" aria-live="polite"></div>
+    <div class="game-pads" aria-hidden="true"><button type="button" data-g-left tabindex="-1">◀</button><button type="button" data-g-right tabindex="-1">▶</button></div>
   </div>
 </section>
 
@@ -561,5 +577,6 @@
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
 <script src="js/motion.js" defer></script>
+<script src="js/game.js" defer></script>
 </body>
 </html>

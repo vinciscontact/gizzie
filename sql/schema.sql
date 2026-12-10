@@ -46,7 +46,11 @@ insert into settings (key, value) values
   ('upi_name',      '"Gizze Gaming Arena"'),
   ('whatsapp',      '"917397349924"'),
   ('phone',         '"918939307821"'),
-  ('bookings_open', 'true')
+  ('bookings_open', 'true'),
+  ('game_on',       'false'),
+  ('game_offer',    '""'),
+  ('game_code',     '""'),
+  ('game_target',   '200')
 on conflict (key) do nothing;
 
 create or replace function setting(k text) returns jsonb

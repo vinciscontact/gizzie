@@ -35,11 +35,11 @@
     if (!settingsP) {
       settingsP = (live ? db.select("settings", "select=key,value") : Promise.resolve([]))
         .then((rows) => {
-          const s = { open_time: G.hours.open, close_time: G.hours.close, delivery_fee: 0, upi_id: "", upi_name: "Gizze Gaming Arena", whatsapp: G.whatsapp, bookings_open: true, delivery_note: "" };
+          const s = { open_time: G.hours.open, close_time: G.hours.close, delivery_fee: 0, upi_id: "", upi_name: "Gizze Gaming Arena", whatsapp: G.whatsapp, bookings_open: true, delivery_note: "", game_on: false, game_offer: "", game_code: "", game_target: 200 };
           rows.forEach((r) => (s[r.key] = r.value));
           return s;
         })
-        .catch(() => ({ open_time: G.hours.open, close_time: G.hours.close, delivery_fee: 0, upi_id: "", whatsapp: G.whatsapp, bookings_open: true }));
+        .catch(() => ({ open_time: G.hours.open, close_time: G.hours.close, delivery_fee: 0, upi_id: "", whatsapp: G.whatsapp, bookings_open: true, game_on: false, game_target: 200 }));
     }
     return settingsP;
   }
