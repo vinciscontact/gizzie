@@ -295,19 +295,24 @@
   </div>
 </div>
 
-<div class="ticker" aria-hidden="true">
-  <div class="ticker__track">
-    <span>PS5</span><span>PS4 Pro</span><span>PS2 Retro</span><span>VR</span><span>₹30 a head</span><span>Bonus time on PS4 Pro</span><span>Book online, pay at arena</span>
-    <span>PS5</span><span>PS4 Pro</span><span>PS2 Retro</span><span>VR</span><span>₹30 a head</span><span>Bonus time on PS4 Pro</span><span>Book online, pay at arena</span>
-  </div>
+<div class="tickers" aria-hidden="true">
+  <div class="ticker ticker--gold"><div class="ticker__track" data-ticker="1">
+    <span>PS5</span><span>PS4 Pro</span><span>PS2 Retro</span><span>VR</span><span>₹30 a head</span><span>Book online, pay at the arena</span>
+    <span>PS5</span><span>PS4 Pro</span><span>PS2 Retro</span><span>VR</span><span>₹30 a head</span><span>Book online, pay at the arena</span>
+  </div></div>
+  <div class="ticker ticker--blue"><div class="ticker__track" data-ticker="-1">
+    <span>Squad of 4</span><span>Bonus time on PS4 Pro</span><span>Open 10 AM – 11 PM</span><span>Mannadi, Chennai</span><span>No advance payment</span>
+    <span>Squad of 4</span><span>Bonus time on PS4 Pro</span><span>Open 10 AM – 11 PM</span><span>Mannadi, Chennai</span><span>No advance payment</span>
+  </div></div>
 </div>
 
 <!-- ============ RATES ============ -->
 <section id="rates">
+  <span class="bgword" aria-hidden="true" data-bgword>PRICES</span>
   <div class="wrap">
     <div class="head">
       <div>
-        <p class="eyebrow" data-reveal>Price list</p>
+        <p class="eyebrow" data-reveal><span class="lvl">01</span>Price list</p>
         <h2 class="h2" data-reveal>More players, <span class="gold">less each.</span></h2>
         <p class="lead" data-reveal>We come here for peace of mind, so the prices shouldn't stress you out. Tap any price to book it.</p>
       </div>
@@ -327,9 +332,9 @@
 
     <div class="bonus" data-bonus data-reveal>
       <div class="bonus__label"><b>PS4 Pro bonus time</b><span>Free minutes on every hour you book</span></div>
-      <div class="bonus__card"><small>Book 1 hr</small><b>Play 1 hr 10 min</b><span>+10 min free</span></div>
-      <div class="bonus__card"><small>Book 2 hr</small><b>Play 2 hr 15 min</b><span>+15 min free</span></div>
-      <div class="bonus__card"><small>Book 3 hr</small><b>Play 3 hr 20 min</b><span>+20 min free</span></div>
+      <div class="bonus__card"><small>Book 1 hr</small><b>Play 1 hr 10 min</b><i class="meter" style="--base:60;--extra:10"><i></i><i></i></i><span>+10 min free</span></div>
+      <div class="bonus__card"><small>Book 2 hr</small><b>Play 2 hr 15 min</b><i class="meter" style="--base:120;--extra:15"><i></i><i></i></i><span>+15 min free</span></div>
+      <div class="bonus__card"><small>Book 3 hr</small><b>Play 3 hr 20 min</b><i class="meter" style="--base:180;--extra:20"><i></i><i></i></i><span>+20 min free</span></div>
     </div>
     <noscript><p class="lead">PS5 / PS4 Pro, 1 hour: solo ₹100, 2 players ₹150, 3 players ₹210, 4 players ₹240. 3 hours for 4 players: ₹599.</p></noscript>
   </div>
@@ -337,59 +342,66 @@
 
 <!-- ============ HOW IT WORKS ============ -->
 <section class="band" id="how">
+  <span class="bgword" aria-hidden="true" data-bgword>START</span>
   <div class="wrap">
     <div class="head">
       <div>
-        <p class="eyebrow" data-reveal>How booking works</p>
+        <p class="eyebrow" data-reveal><span class="lvl">02</span>How booking works</p>
         <h2 class="h2" data-reveal>Book in <span class="gold">30 seconds.</span></h2>
       </div>
       <a href="book/" class="btn" data-reveal>Book a slot</a>
     </div>
-    <div class="steps" data-reveal>
-      <div class="step"><h3 class="h3">Pick console &amp; time</h3><p>See which slots are free today and for the next two weeks, for 1 to 4 players.</p></div>
-      <div class="step"><h3 class="h3">Get your booking ID</h3><p>Your station is held for you. Send the ID to us on WhatsApp if you want a reminder.</p></div>
-      <div class="step"><h3 class="h3">Walk in, play, pay</h3><p>Show the ID at the counter. Pay by UPI or cash after you play. No advance needed.</p></div>
+    <div class="steps" data-steps>
+      <div class="steps__track" aria-hidden="true"><i data-steps-fill></i></div>
+      <div class="step"><span class="step__n">01</span><h3 class="h3">Pick console &amp; time</h3><p>See which slots are free today and for the next two weeks, for 1 to 4 players.</p></div>
+      <div class="step"><span class="step__n">02</span><h3 class="h3">Get your booking ID</h3><p>Your station is held for you. Send the ID to us on WhatsApp if you want a reminder.</p></div>
+      <div class="step"><span class="step__n">03</span><h3 class="h3">Walk in, play, pay</h3><p>Show the ID at the counter. Pay by UPI or cash after you play. No advance needed.</p></div>
     </div>
   </div>
 </section>
 
 <!-- ============ CONSOLES ============ -->
 <section id="consoles">
+  <span class="bgword" aria-hidden="true" data-bgword>PLAY</span>
   <div class="wrap">
     <div class="head">
       <div>
-        <p class="eyebrow" data-reveal>The arena</p>
+        <p class="eyebrow" data-reveal><span class="lvl">03</span>The arena</p>
         <h2 class="h2" data-reveal>Four ways <span class="gold">to play.</span></h2>
       </div>
     </div>
     <div class="consoles">
-      <article class="console" data-reveal>
+      <article class="console console--silver" data-console>
+        <span class="console__glyph" aria-hidden="true">5</span>
         <span class="console__tag">Most popular</span>
         <h3>PS5</h3>
         <p>The latest games in 4K, with DualSense controllers for up to four players.</p>
         <div class="console__from"><small>4 players, 30 min</small><b>₹30<small> /head</small></b></div>
         <a href="book/?c=ps5" class="btn btn--sm btn--block">Book PS5</a>
       </article>
-      <article class="console console--blue" data-reveal>
+      <article class="console console--blue" data-console>
+        <span class="console__glyph" aria-hidden="true">4</span>
         <span class="console__tag">Bonus time</span>
         <h3>PS4 Pro</h3>
         <p>Same prices as PS5, plus up to 20 free minutes when you book by the hour.</p>
         <div class="console__from"><small>Book 3 hr</small><b>+20<small> min free</small></b></div>
-        <a href="book/?c=ps4pro" class="btn btn--sm btn--block btn--blue">Book PS4 Pro</a>
+        <a href="book/?c=ps4pro" class="btn btn--sm btn--block">Book PS4 Pro</a>
       </article>
-      <article class="console" data-reveal>
+      <article class="console console--gold" data-console>
+        <span class="console__glyph" aria-hidden="true">2</span>
         <span class="console__tag">Retro</span>
         <h3>PS2</h3>
         <p>The classics you grew up with. Priced per controller, per hour.</p>
         <div class="console__from"><small>Per controller</small><b>₹69<small> /hr</small></b></div>
         <a href="book/?c=ps2" class="btn btn--sm btn--block">Book PS2</a>
       </article>
-      <article class="console console--blue" data-reveal>
+      <article class="console console--sun" data-console>
+        <span class="console__glyph" aria-hidden="true">VR</span>
         <span class="console__tag">Solo</span>
         <h3>VR</h3>
         <p>Step inside the game. 15, 30 or 45-minute sessions on one headset.</p>
         <div class="console__from"><small>15 minutes</small><b>₹150</b></div>
-        <a href="book/?c=vr" class="btn btn--sm btn--block btn--blue">Book VR</a>
+        <a href="book/?c=vr" class="btn btn--sm btn--block">Book VR</a>
       </article>
     </div>
     <div class="am-row" data-reveal>
@@ -403,10 +415,11 @@
 
 <!-- ============ STORE ============ -->
 <section class="band" id="store" data-store-teaser hidden>
+  <span class="bgword" aria-hidden="true" data-bgword>GEAR</span>
   <div class="wrap">
     <div class="head">
       <div>
-        <p class="eyebrow" data-reveal>Gizze store</p>
+        <p class="eyebrow" data-reveal><span class="lvl">04</span>Gizze store</p>
         <h2 class="h2" data-reveal>Gear up, <span class="gold">delivered.</span></h2>
         <p class="lead" data-reveal>Controllers, headsets and accessories delivered across Chennai. Pay by UPI or cash on delivery.</p>
       </div>
@@ -418,31 +431,38 @@
 
 <!-- ============ FAQ ============ -->
 <section id="faq">
+  <span class="bgword" aria-hidden="true" data-bgword>FAQ</span>
   <div class="faq__grid">
     <div>
-      <p class="eyebrow" data-reveal>Questions</p>
+      <p class="eyebrow" data-reveal><span class="lvl">05</span>Questions</p>
       <h2 class="h2" data-reveal>Good to <span class="gold">know.</span></h2>
       <p class="lead" data-reveal>Something else? WhatsApp us on <a class="gold" data-wa="Hi Gizze! I have a question.">+91 73973 49924</a>.</p>
     </div>
     <div class="faq__list" data-reveal>
-      <details><summary>Do I have to pay in advance?</summary><p>No. Booking online holds your station. You pay at the counter by UPI or cash.</p></details>
-      <details><summary>How is the price worked out?</summary><p>The price is for the whole group, by console, number of players and duration. Four players on PS5 for an hour is ₹240 in total, which is ₹60 each.</p></details>
-      <details><summary>What is PS4 Pro bonus time?</summary><p>Book a PS4 Pro by the hour and you get extra minutes free: +10 on 1 hour, +15 on 2 hours, +20 on 3 hours.</p></details>
-      <details><summary>What if I'm running late?</summary><p>Your station is held for 15 minutes from the start time. Your session still ends at the booked time, so message us on WhatsApp if you'll be late.</p></details>
-      <details><summary>Can I cancel or change a booking?</summary><p>Yes. WhatsApp us your booking ID and we'll move or cancel it.</p></details>
-      <details><summary>How does PS2 and VR pricing work?</summary><p>PS2 is ₹69 per controller per hour. VR is ₹150 for 15 minutes, ₹249 for 30 and ₹349 for 45.</p></details>
+      <details><summary><span class="q">Q1</span>Do I have to pay in advance?</summary><p>No. Booking online holds your station. You pay at the counter by UPI or cash.</p></details>
+      <details><summary><span class="q">Q2</span>How is the price worked out?</summary><p>The price is for the whole group, by console, number of players and duration. Four players on PS5 for an hour is ₹240 in total, which is ₹60 each.</p></details>
+      <details><summary><span class="q">Q3</span>What is PS4 Pro bonus time?</summary><p>Book a PS4 Pro by the hour and you get extra minutes free: +10 on 1 hour, +15 on 2 hours, +20 on 3 hours.</p></details>
+      <details><summary><span class="q">Q4</span>What if I'm running late?</summary><p>Your station is held for 15 minutes from the start time. Your session still ends at the booked time, so message us on WhatsApp if you'll be late.</p></details>
+      <details><summary><span class="q">Q5</span>Can I cancel or change a booking?</summary><p>Yes. WhatsApp us your booking ID and we'll move or cancel it.</p></details>
+      <details><summary><span class="q">Q6</span>How does PS2 and VR pricing work?</summary><p>PS2 is ₹69 per controller per hour. VR is ₹150 for 15 minutes, ₹249 for 30 and ₹349 for 45.</p></details>
     </div>
   </div>
 </section>
 
 <!-- ============ VISIT ============ -->
 <section class="band" id="visit">
+  <span class="bgword" aria-hidden="true" data-bgword>FIND US</span>
   <div class="wrap">
     <div class="head">
       <div>
-        <p class="eyebrow" data-reveal>Find us</p>
+        <p class="eyebrow" data-reveal><span class="lvl">06</span>Find us</p>
         <h2 class="h2" data-reveal>400 m from <span class="gold">Mannadi Metro.</span></h2>
       </div>
+    </div>
+    <div class="route" data-reveal aria-label="Route from Mannadi Metro to Gizze, about 400 metres">
+      <div class="route__stop"><b>M</b><span>Mannadi Metro</span></div>
+      <div class="route__line" aria-hidden="true"><i data-route-dot></i><small>400 m · 5 min walk</small></div>
+      <div class="route__stop route__stop--end"><img src="assets/logo-mark.webp" alt="" width="40" height="40" loading="lazy" /><span>Gizze, 2nd floor</span></div>
     </div>
     <div class="visit__grid">
       <div class="visit__info" data-reveal>
@@ -466,10 +486,18 @@
 
 <!-- ============ FINAL CTA ============ -->
 <section class="final">
-  <h2 class="h2" data-reveal>Your squad's next game night starts here.</h2>
-  <p data-reveal>Book your slot now and pay when you play.</p>
-  <a href="book/" class="btn" data-reveal>Book a slot</a>
-  <div class="final__alt" data-reveal><a data-wa>WhatsApp us</a><a href="tel:+918939307821">Call +91 89393 07821</a></div>
+  <canvas class="final__canvas synth" aria-hidden="true" data-horizon=".78" data-sun=".17"></canvas>
+  <div class="final__in">
+    <p class="eyebrow eyebrow--center" data-reveal>Player 1, ready?</p>
+    <h2 class="final__title" data-reveal>Game night<br /><span class="gold">starts here.</span></h2>
+    <p class="final__sub" data-reveal>Book your slot now and pay when you play.</p>
+    <div class="final__ctas" data-reveal>
+      <a href="book/" class="btn">Book a slot
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn--ghost" data-wa>WhatsApp us</a>
+    </div>
+    <a class="final__call" href="tel:+918939307821" data-reveal>or call +91 89393 07821</a>
+  </div>
 </section>
 
 </main>

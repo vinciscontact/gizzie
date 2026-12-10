@@ -3,11 +3,17 @@
    navy sky, bolt-gold sun, electric-blue grid. */
 (() => {
   "use strict";
-  const canvas = document.querySelector(".hero__canvas");
-  if (!canvas || !canvas.getContext) return;
-  const ctx = canvas.getContext("2d");
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const scene = (window.heroScene = { speed: 1, sunLift: 0 });
+  const hero = document.querySelector(".hero__canvas");
+  if (hero) window.heroScene = make(hero, { parallax: true });
+  document.querySelectorAll("canvas.synth").forEach((c) => make(c, {
+    horizon: +c.dataset.horizon || 0, sun: +c.dataset.sun || 0,
+  }));
+
+  function make(canvas, opt) {
+  if (!canvas.getContext) return null;
+  const ctx = canvas.getContext("2d");
+  const scene = { speed: 1, sunLift: 0 };
   let w = 0, h = 0, dpr = 1, stars = [], skyline = [], t = 0, running = true, mx = 0, tmx = 0;
 
   function build() {
@@ -27,7 +33,7 @@
     }
   }
 
-  function horizonY() { return h * (w < 700 ? 0.56 : 0.62); }
+  function horizonY() { return h * (opt.horizon || (w < 700 ? 0.56 : 0.62)); }
 
   function draw() {
     const horizon = horizonY();
@@ -46,7 +52,7 @@
     ctx.globalAlpha = 1;
 
     // sun
-    const R = Math.min(w, h) * (w < 700 ? 0.34 : 0.26);
+    const R = Math.min(w, h) * (opt.sun || (w < 700 ? 0.34 : 0.26));
     const sy = horizon - R * 0.35 - scene.sunLift;
     const sg = ctx.createLinearGradient(0, sy - R, 0, sy + R);
     sg.addColorStop(0, "#fff1a8"); sg.addColorStop(0.4, "#ffc21a"); sg.addColorStop(0.75, "#ff8a00"); sg.addColorStop(1, "#e2531b");
@@ -109,11 +115,13 @@
 
   build();
   addEventListener("resize", () => { build(); draw(); });
-  if (reduce) { draw(); return; }
-  if (matchMedia("(pointer: fine)").matches) addEventListener("pointermove", (e) => { tmx = (e.clientX / innerWidth - 0.5) * 2; }, { passive: true });
+  if (reduce) { draw(); return scene; }
+  if (opt.parallax && matchMedia("(pointer: fine)").matches) addEventListener("pointermove", (e) => { tmx = (e.clientX / innerWidth - 0.5) * 2; }, { passive: true });
   new IntersectionObserver(([en]) => {
     const was = running; running = en.isIntersecting;
     if (running && !was) requestAnimationFrame(loop);
   }).observe(canvas);
   requestAnimationFrame(loop);
+  return scene;
+  }
 })();
