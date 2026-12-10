@@ -553,3 +553,123 @@ html:not(.anim) .step__n { color: var(--gold); -webkit-text-stroke-color: var(--
 .final__ctas .btn--ghost { background: rgba(4, 6, 13, .75); }
 .final__call { color: var(--silver); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
 @media (max-width: 600px) { .final__ctas .btn { flex: 1 1 100%; } }
+
+
+/* =========================================================
+   SQUAD BUILDER (rate card)
+   ========================================================= */
+.board { position: relative; border: 1px solid var(--line-2); border-radius: var(--r); background: var(--panel); padding: clamp(16px, 2.4vw, 28px); box-shadow: 8px 8px 0 rgba(47, 125, 255, .35); }
+.board::after { content: ""; position: absolute; inset: 0; pointer-events: none; border-radius: inherit;
+  background: repeating-linear-gradient(180deg, rgba(255,255,255,.022) 0 1px, transparent 1px 3px); }
+.board__ctl { display: flex; flex-wrap: wrap; gap: 18px 36px; align-items: end; margin-bottom: clamp(16px, 2vw, 24px); }
+.board__group > small { display: block; font-size: .72rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); margin-bottom: 8px; }
+.board__consoles { display: flex; flex-wrap: wrap; gap: 6px; }
+.board__consoles button {
+  --cc: var(--silver); --ci: var(--ink);
+  min-height: 48px; min-width: 92px; padding: 8px 18px; border-radius: var(--r); border: 2px solid var(--line-2);
+  font-family: var(--f-display); font-weight: 600; text-transform: uppercase; letter-spacing: .04em; color: var(--silver);
+  transition: background .2s, border-color .2s, color .2s, transform .2s var(--ease);
+}
+.board__consoles .c-silver { --cc: #e6ebf4; } .board__consoles .c-blue { --cc: var(--blue); --ci: #fff; }
+.board__consoles .c-gold { --cc: var(--gold); } .board__consoles .c-sun { --cc: #ff7a1a; }
+.board__consoles button:hover { border-color: var(--cc); color: var(--fg); }
+.board__consoles button[aria-selected="true"] { background: var(--cc); border-color: var(--cc); color: var(--ci); transform: translateY(-2px); box-shadow: 0 3px 0 var(--fg); }
+
+.pads { display: flex; gap: 6px; }
+.pads button {
+  position: relative; width: 64px; height: 52px; border-radius: var(--r); border: 2px solid var(--line-2);
+  display: grid; place-items: center; color: var(--muted); transition: .2s var(--ease);
+}
+.pads svg { width: 34px; height: 24px; fill: currentColor; }
+.pads svg .k { fill: none; stroke: var(--panel); stroke-width: 1.6; stroke-linecap: round; }
+.pads circle.k { fill: var(--panel); stroke: none; }
+.pads b { position: absolute; top: 2px; right: 5px; font-family: var(--f-display); font-size: .72rem; line-height: 1; }
+.pads button:hover { color: var(--fg); border-color: var(--fg); }
+/* every pad up to the chosen count lights up */
+.pads[data-n="1"] button:nth-child(-n + 1),
+.pads[data-n="2"] button:nth-child(-n + 2),
+.pads[data-n="3"] button:nth-child(-n + 3),
+.pads[data-n="4"] button:nth-child(-n + 4) { color: var(--ink); background: var(--gold); border-color: var(--gold); }
+.pads button[aria-checked="true"] { transform: translateY(-2px); box-shadow: 0 3px 0 var(--fg); }
+
+.board__tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.board__tiles:has(> :nth-child(3):last-child) { grid-template-columns: repeat(3, 1fr); }
+.tile {
+  position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 2px; min-height: 210px;
+  padding: 18px 18px 16px; border-radius: var(--r); border: 2px solid var(--line-2); background: var(--bg-2);
+  transition: transform .2s var(--ease), box-shadow .2s var(--ease), border-color .2s;
+  animation: tileIn .45s var(--ease) both; animation-delay: calc(var(--i) * 50ms);
+}
+@keyframes tileIn { from { opacity: 0; transform: translateY(12px) scale(.98); } }
+@media (prefers-reduced-motion: reduce) { .tile { animation: none; } }
+.tile:hover { transform: translate(-3px, -3px); box-shadow: 6px 6px 0 var(--gold); border-color: var(--gold); }
+.tile__tag { position: absolute; top: -1px; right: 14px; transform: translateY(-50%); background: var(--fg); color: var(--ink); font-size: .66rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; padding: 3px 8px; border-radius: 3px; }
+.tile__dur { font-family: var(--f-display); font-weight: 600; text-transform: uppercase; font-size: 1.05rem; letter-spacing: .04em; color: var(--silver); }
+.tile__price { font-family: var(--f-display); font-weight: 700; font-size: clamp(2.3rem, 4vw, 3.4rem); line-height: 1.05; letter-spacing: -.02em; white-space: nowrap; margin-top: 6px; }
+.tile__each { color: var(--gold); font-weight: 700; }
+.tile__bonus { margin-top: 6px; font-size: .74rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--ink); background: var(--gold);
+  padding: 3px 8px; border-radius: 3px; background-image: repeating-linear-gradient(135deg, rgba(4,6,13,.16) 0 3px, transparent 3px 6px); }
+.tile__go { margin-top: auto; padding-top: 14px; display: inline-flex; align-items: center; gap: 6px; font-family: var(--f-display); font-weight: 600; text-transform: uppercase; letter-spacing: .06em; font-size: .85rem; }
+.tile__go svg { width: 16px; height: 16px; transition: transform .2s var(--ease); }
+.tile:hover .tile__go svg { transform: translateX(4px); }
+.tile--best { background: var(--gold); border-color: var(--gold); color: var(--ink); }
+.tile--best .tile__dur, .tile--best .tile__each { color: var(--ink); }
+.tile--best .tile__tag { background: var(--ink); color: var(--gold); }
+.tile--best .tile__bonus { background: var(--ink); color: var(--gold); }
+.tile--best:hover { box-shadow: 6px 6px 0 var(--fg); border-color: var(--gold); }
+.board__tiles[data-c="ps4pro"] .tile:not(.tile--best):hover { box-shadow: 6px 6px 0 var(--blue); border-color: var(--blue); }
+.board__note { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; margin-top: 16px; color: var(--muted); font-size: .9rem; }
+
+.fulltable { margin-top: 14px; }
+.fulltable summary { cursor: pointer; display: inline-flex; align-items: center; gap: 8px; font-weight: 700; color: var(--silver); padding: 8px 0; list-style: none; }
+.fulltable summary::-webkit-details-marker { display: none; }
+.fulltable summary::before { content: "+"; font-family: var(--f-display); color: var(--gold); font-size: 1.2rem; line-height: 1; transition: transform .25s; }
+.fulltable[open] summary::before { transform: rotate(45deg); }
+.fulltable .ratecard { margin-top: 8px; box-shadow: none; }
+
+@media (max-width: 900px) { .board__tiles, .board__tiles:has(> :nth-child(3):last-child) { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) {
+  .board__ctl { gap: 14px; }
+  .board__consoles { display: grid; grid-template-columns: repeat(4, 1fr); }
+  .board__consoles button { min-width: 0; padding: 8px 2px; font-size: .78rem; letter-spacing: 0; white-space: nowrap; }
+  .board__group { width: 100%; }
+  .pads { display: grid; grid-template-columns: repeat(4, 1fr); }
+  .pads button { width: auto; }
+  .tile { min-height: 168px; padding: 14px 12px 12px; }
+  .tile__price { font-size: 2rem; }
+  .tile__dur { font-size: .9rem; }
+}
+
+/* =========================================================
+   FAQ ask card · Find us tiles · amenities
+   ========================================================= */
+.askcard { margin-top: 26px; padding: 22px; border-radius: var(--r); background: var(--panel); border: 1px solid var(--line-2); box-shadow: 6px 6px 0 rgba(43, 212, 125, .35); max-width: 380px; }
+.askcard b { font-family: var(--f-display); text-transform: uppercase; font-size: 1.2rem; font-weight: 600; }
+.askcard p { color: var(--muted); margin: 6px 0 16px; }
+.btn--wa { --bc: var(--green); --tc: var(--ink); }
+
+.visit__info { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); border: 1px solid var(--line-2); overflow: hidden; }
+.visit__row { background: var(--panel); border: 0; padding: 18px 20px; }
+.visit__row:first-child { grid-column: 1 / -1; padding: 24px 22px; }
+.visit__row:first-child a { font-family: var(--f-display); font-weight: 600; font-size: clamp(1.2rem, 2vw, 1.55rem); line-height: 1.25; display: block; }
+.visit__row:nth-child(2) span { font-family: var(--f-display); font-weight: 600; font-size: 1.1rem; }
+.visit__row a, .visit__row span { font-weight: 600; }
+.visit__btns { grid-column: 1 / -1; background: var(--panel); margin: 0; padding: 18px 20px; }
+@media (max-width: 420px) { .visit__info { grid-template-columns: 1fr; } }
+
+.am-row { border: 0; gap: 10px; background: none; margin-top: 14px; }
+.am { border: 1px solid var(--line-2) !important; border-radius: var(--r); background: var(--bg-2); padding: 16px 18px; }
+.am svg { width: 40px; height: 40px; padding: 8px; border-radius: var(--r); background: rgba(255, 194, 26, .12); }
+@media (max-width: 800px) { .am-row { grid-template-columns: 1fr 1fr; } }
+
+/* ---------------- page banner (book, store): a small sunset poster ---------------- */
+.pagehero {
+  position: relative; isolation: isolate; overflow: hidden; border-radius: var(--r);
+  padding: clamp(28px, 4vw, 52px) clamp(20px, 4vw, 48px) clamp(90px, 10vw, 130px) !important;
+  background: linear-gradient(180deg, #04060d 0%, #071538 45%, #123a8c 80%, #04060d 80.2%);
+  box-shadow: 8px 8px 0 rgba(47, 125, 255, .35); border: 1px solid var(--line-2);
+}
+.pagehero .synth { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
+.pagehero .h2 { text-shadow: 0 3px 20px rgba(4, 6, 13, .8); }
+.pagehero .lead { color: var(--silver); text-shadow: 0 2px 10px rgba(4, 6, 13, .9); max-width: 46ch; }
+.pagehero .chips, .pagehero .store-hero__chips { position: relative; }

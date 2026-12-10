@@ -33,14 +33,45 @@
     $("[data-rate-note]").textContent =
       c === "ps2" ? "₹69 per controller, per hour." :
       c === "vr" ? "One player per headset." :
-      c === "ps4pro" ? "Same prices as PS5, plus free bonus minutes on hourly bookings." :
-      "Big number is the total for the group. Small number is what each person pays.";
+      c === "ps4pro" ? "Same prices as PS5, plus free minutes on every hourly booking." :
+      "Total for the group, split however you like.";
+  }
+  /* squad builder: console + players -> duration tiles */
+  const tiles = $("[data-tiles]");
+  const pads = $("[data-pads]");
+  const state = { c: "ps5", p: 4 };
+  const TAG = { 60: "Most popular", 180: "Best value" };
+  function renderTiles() {
+    const { c } = state;
+    const con = G.CONSOLES[c];
+    const p = Math.min(state.p, Math.max(...con.players));
+    $("[data-pads-wrap]").hidden = c === "vr";
+    $("[data-pads-label]").textContent = c === "ps2" ? "How many controllers?" : "How many playing?";
+    $$("[data-p]", pads).forEach((b) => b.setAttribute("aria-checked", String(+b.dataset.p === p)));
+    pads.dataset.n = p;
+    tiles.dataset.c = c;
+    tiles.innerHTML = con.minutes.map((m, i) => {
+      const r = rate(c, m, p);
+      const tag = (c === "ps5" || c === "ps4pro") ? TAG[m] : (c === "vr" && m === 15 ? "Try it" : "");
+      const best = tag === "Best value";
+      const each = p > 1 ? `<span class="tile__each">${inr(r.amount / p)} each</span>` : `<span class="tile__each">${c === "vr" ? "one headset" : "solo"}</span>`;
+      const label = `${con.name}, ${c === "vr" ? "" : p + (p === 1 ? " player, " : " players, ")}${mins(m)}, ${inr(r.amount)}`;
+      return `<a class="tile${best ? " tile--best" : ""}" style="--i:${i}" href="book/?c=${c}&m=${m}&p=${p}" aria-label="Book ${label}">
+        ${tag ? `<span class="tile__tag">${tag}</span>` : ""}
+        <span class="tile__dur">${mins(m)}</span>
+        <b class="tile__price">${inr(r.amount)}</b>
+        ${each}
+        ${r.bonus ? `<span class="tile__bonus">+${r.bonus} min free</span>` : ""}
+        <span class="tile__go">Book <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </a>`;
+    }).join("");
+    renderRates(c);
   }
   const tabs = $("[data-rate-tabs]");
   tabs.addEventListener("click", (e) => {
     const b = e.target.closest("[data-c]"); if (!b) return;
     $$("[data-c]", tabs).forEach((x) => x.setAttribute("aria-selected", String(x === b)));
-    renderRates(b.dataset.c);
+    state.c = b.dataset.c; renderTiles();
   });
   tabs.addEventListener("keydown", (e) => {
     if (!["ArrowLeft", "ArrowRight"].includes(e.key)) return;
@@ -49,7 +80,17 @@
     const n = all[(i + (e.key === "ArrowRight" ? 1 : all.length - 1)) % all.length];
     n.focus(); n.click();
   });
-  renderRates("ps5");
+  pads.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-p]"); if (!b) return;
+    state.p = +b.dataset.p; renderTiles();
+  });
+  pads.addEventListener("keydown", (e) => {
+    if (!["ArrowLeft", "ArrowRight"].includes(e.key)) return;
+    e.preventDefault();
+    state.p = Math.min(4, Math.max(1, state.p + (e.key === "ArrowRight" ? 1 : -1)));
+    renderTiles(); $(`[data-p="${state.p}"]`, pads).focus();
+  });
+  renderTiles();
 
   /* ---------------- hours ---------------- */
   settings().then((s) => {

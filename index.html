@@ -318,16 +318,29 @@
       </div>
     </div>
 
-    <div class="seg rates__tabs" role="tablist" aria-label="Console" data-rate-tabs>
-      <button role="tab" aria-selected="true" data-c="ps5">PS5</button>
-      <button role="tab" aria-selected="false" data-c="ps4pro">PS4 Pro</button>
-      <button role="tab" aria-selected="false" data-c="ps2">PS2</button>
-      <button role="tab" aria-selected="false" data-c="vr">VR</button>
-    </div>
-
-    <div class="ratecard" data-reveal>
-      <div class="ratecard__scroll"><table class="rt" data-rate-table></table></div>
-      <div class="ratecard__foot"><span data-rate-note>Big number is the total for the group. Small number is per head.</span><a class="gold" href="book/">Check free slots →</a></div>
+    <div class="board" data-board>
+      <div class="board__ctl">
+        <div class="board__group">
+          <small>Console</small>
+          <div class="board__consoles" role="tablist" aria-label="Console" data-rate-tabs>
+            <button role="tab" aria-selected="true" data-c="ps5" class="c-silver">PS5</button>
+            <button role="tab" aria-selected="false" data-c="ps4pro" class="c-blue">PS4 Pro</button>
+            <button role="tab" aria-selected="false" data-c="ps2" class="c-gold">PS2</button>
+            <button role="tab" aria-selected="false" data-c="vr" class="c-sun">VR</button>
+          </div>
+        </div>
+        <div class="board__group" data-pads-wrap>
+          <small data-pads-label>How many playing?</small>
+          <div class="pads" role="radiogroup" aria-label="Players" data-pads>
+            <button role="radio" aria-checked="false" data-p="1" aria-label="1 player"><svg viewBox="0 0 32 22" aria-hidden="true"><path d="M8 2h16a7 7 0 0 1 6.8 5.4l1 4.6A5.2 5.2 0 0 1 22.6 15l-1.4-1.6H10.8L9.4 15A5.2 5.2 0 0 1 .2 12l1-4.6A7 7 0 0 1 8 2Z"/><path class="k" d="M8 6v5M5.5 8.5h5"/><circle class="k" cx="22" cy="7" r="1.2"/><circle class="k" cx="25" cy="10" r="1.2"/></svg><b>1</b></button>
+            <button role="radio" aria-checked="false" data-p="2" aria-label="2 players"><svg viewBox="0 0 32 22" aria-hidden="true"><path d="M8 2h16a7 7 0 0 1 6.8 5.4l1 4.6A5.2 5.2 0 0 1 22.6 15l-1.4-1.6H10.8L9.4 15A5.2 5.2 0 0 1 .2 12l1-4.6A7 7 0 0 1 8 2Z"/><path class="k" d="M8 6v5M5.5 8.5h5"/><circle class="k" cx="22" cy="7" r="1.2"/><circle class="k" cx="25" cy="10" r="1.2"/></svg><b>2</b></button>
+            <button role="radio" aria-checked="false" data-p="3" aria-label="3 players"><svg viewBox="0 0 32 22" aria-hidden="true"><path d="M8 2h16a7 7 0 0 1 6.8 5.4l1 4.6A5.2 5.2 0 0 1 22.6 15l-1.4-1.6H10.8L9.4 15A5.2 5.2 0 0 1 .2 12l1-4.6A7 7 0 0 1 8 2Z"/><path class="k" d="M8 6v5M5.5 8.5h5"/><circle class="k" cx="22" cy="7" r="1.2"/><circle class="k" cx="25" cy="10" r="1.2"/></svg><b>3</b></button>
+            <button role="radio" aria-checked="true" data-p="4" aria-label="4 players"><svg viewBox="0 0 32 22" aria-hidden="true"><path d="M8 2h16a7 7 0 0 1 6.8 5.4l1 4.6A5.2 5.2 0 0 1 22.6 15l-1.4-1.6H10.8L9.4 15A5.2 5.2 0 0 1 .2 12l1-4.6A7 7 0 0 1 8 2Z"/><path class="k" d="M8 6v5M5.5 8.5h5"/><circle class="k" cx="22" cy="7" r="1.2"/><circle class="k" cx="25" cy="10" r="1.2"/></svg><b>4</b></button>
+          </div>
+        </div>
+      </div>
+      <div class="board__tiles" data-tiles aria-live="polite"></div>
+      <p class="board__note"><span data-rate-note>Total for the group, split however you like.</span><a class="gold" href="book/">See free slots →</a></p>
     </div>
 
     <div class="bonus" data-bonus data-reveal>
@@ -336,6 +349,10 @@
       <div class="bonus__card"><small>Book 2 hr</small><b>Play 2 hr 15 min</b><i class="meter" style="--base:120;--extra:15"><i></i><i></i></i><span>+15 min free</span></div>
       <div class="bonus__card"><small>Book 3 hr</small><b>Play 3 hr 20 min</b><i class="meter" style="--base:180;--extra:20"><i></i><i></i></i><span>+20 min free</span></div>
     </div>
+    <details class="fulltable">
+      <summary>See the full rate card</summary>
+      <div class="ratecard"><div class="ratecard__scroll"><table class="rt" data-rate-table></table></div></div>
+    </details>
     <noscript><p class="lead">PS5 / PS4 Pro, 1 hour: solo ₹100, 2 players ₹150, 3 players ₹210, 4 players ₹240. 3 hours for 4 players: ₹599.</p></noscript>
   </div>
 </section>
@@ -436,7 +453,12 @@
     <div>
       <p class="eyebrow" data-reveal><span class="lvl">05</span>Questions</p>
       <h2 class="h2" data-reveal>Good to <span class="gold">know.</span></h2>
-      <p class="lead" data-reveal>Something else? WhatsApp us on <a class="gold" data-wa="Hi Gizze! I have a question.">+91 73973 49924</a>.</p>
+      <p class="lead" data-reveal>Short answers to what people ask us most.</p>
+      <div class="askcard" data-reveal>
+        <b>Still got a question?</b>
+        <p>Message us on WhatsApp and we'll sort it out.</p>
+        <a class="btn btn--sm btn--wa" data-wa="Hi Gizze! I have a question.">WhatsApp +91 73973 49924</a>
+      </div>
     </div>
     <div class="faq__list" data-reveal>
       <details><summary><span class="q">Q1</span>Do I have to pay in advance?</summary><p>No. Booking online holds your station. You pay at the counter by UPI or cash.</p></details>

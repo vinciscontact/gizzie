@@ -143,8 +143,6 @@
   /* ---------- faq + visit ---------- */
   if (document.querySelector(".faq__list"))
     gsap.from(".faq__list details", { x: 30, opacity: 0, stagger: .06, duration: .6, ease: "power3.out", scrollTrigger: { trigger: ".faq__list", start: "top 85%", once: true } });
-  if (document.querySelector(".visit__map"))
-    gsap.from(".visit__map", { clipPath: "inset(0 0 100% 0)", duration: 1, ease: "power3.inOut", scrollTrigger: { trigger: ".visit__map", start: "top 85%", once: true } });
 
   /* ---------- final: content rises out of the horizon ---------- */
   if (document.querySelector(".final__in"))

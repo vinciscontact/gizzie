@@ -100,3 +100,37 @@
 .done__list dd { font-weight: 600; text-align: right; }
 .done__note { color: var(--muted); font-size: .9rem; margin: 14px 0; }
 .done__btns { display: grid; gap: 8px; }
+
+
+/* ---------------- poster upgrades ---------------- */
+.bk__head.pagehero { margin-bottom: clamp(20px, 3vw, 32px); }
+.bk__step { transition: border-color .25s; }
+.bk__step:focus-within { border-color: rgba(255, 194, 26, .55); }
+.bk__step legend > span { border-radius: 4px; width: 30px; height: 30px; font-family: var(--f-display); font-size: .9rem; }
+/* console choice carries the console's colour, like the cards on the home page */
+[data-pick="console"] button { font-family: var(--f-display); text-transform: uppercase; letter-spacing: .03em; font-size: 1.05rem; padding: 14px 8px; transition: transform .2s var(--ease), box-shadow .2s, background .2s, border-color .2s; }
+[data-pick="console"] button small { font-family: var(--f-body); text-transform: none; letter-spacing: 0; }
+[data-pick="console"] [data-v="ps5"][aria-checked="true"] { background: #e6ebf4; border-color: #e6ebf4; }
+[data-pick="console"] [data-v="ps4pro"][aria-checked="true"] { background: var(--blue); border-color: var(--blue); color: #fff; }
+[data-pick="console"] [data-v="ps4pro"][aria-checked="true"] small { color: rgba(255, 255, 255, .85); }
+[data-pick="console"] [data-v="vr"][aria-checked="true"] { background: #ff7a1a; border-color: #ff7a1a; }
+.seg button[aria-checked="true"], .days button[aria-checked="true"], .slot[aria-pressed="true"] { transform: translateY(-2px); box-shadow: 0 3px 0 var(--fg); }
+.slot { transition: transform .15s var(--ease), box-shadow .15s, border-color .15s, background .15s; }
+
+/* summary as a ticket */
+.bk__sum { border: 0; background: var(--fg); color: var(--ink); padding: 0; box-shadow: 8px 8px 0 var(--gold); overflow: visible; }
+.bk__sum > * { padding-left: 20px; padding-right: 20px; }
+.bk__sumtitle { margin: 0; padding-top: 14px; padding-bottom: 12px; background: var(--gold); color: var(--ink); border-radius: var(--r) var(--r) 0 0; letter-spacing: .14em; }
+.bk__sum dl { padding-top: 8px; }
+.bk__sum dl div { border-bottom: 1px dashed rgba(4, 6, 13, .2); }
+.bk__sum dt, .bk__price span, .bk__price small, .bk__fine { color: rgba(4, 6, 13, .62); }
+.bk__price { position: relative; margin-top: 8px; border-top: 2px dashed rgba(4, 6, 13, .3); }
+.bk__price::before, .bk__price::after { /* ticket notches */
+  content: ""; position: absolute; top: -12px; width: 22px; height: 22px; border-radius: 50%; background: var(--bg);
+}
+.bk__price::before { left: -11px; } .bk__price::after { right: -11px; }
+.bk__price b { font-size: 3rem; font-weight: 700; letter-spacing: -.02em; }
+.bk__bonus { background: var(--ink); color: var(--gold); border: 0; }
+.bk__sum .btn { --bc: var(--ink); --tc: var(--gold); }
+.bk__sum .btn:hover { box-shadow: 3px 3px 0 var(--gold); }
+.bk__fine { padding-bottom: 16px; }

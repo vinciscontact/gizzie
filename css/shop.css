@@ -226,3 +226,16 @@
 .done__recap ul { list-style: none; padding: 0; }
 .done__recap li, .done__recap p { display: flex; justify-content: space-between; gap: 12px; padding: 5px 0; color: var(--silver); }
 .done__actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+
+/* ---------------- poster upgrades ---------------- */
+.store-hero.pagehero { width: min(var(--max), calc(100% - 2 * var(--gutter))); margin: 20px auto 18px; }
+.pagehero .pay span { background: rgba(4, 6, 13, .7); }
+.empty {
+  border: 0; padding: clamp(40px, 6vw, 72px) 20px; position: relative; overflow: hidden; isolation: isolate;
+  background: var(--panel); box-shadow: 8px 8px 0 rgba(255, 194, 26, .35);
+}
+.empty::before { /* hazard tape across the top: stock incoming */
+  content: ""; position: absolute; left: 0; right: 0; top: 0; height: 14px;
+  background: repeating-linear-gradient(135deg, var(--gold) 0 14px, var(--ink) 14px 28px);
+}
+.empty h2 { font-family: var(--f-display); text-transform: uppercase; font-size: clamp(1.8rem, 4vw, 2.8rem); line-height: 1.05; }

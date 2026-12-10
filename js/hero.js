@@ -7,7 +7,7 @@
   const hero = document.querySelector(".hero__canvas");
   if (hero) window.heroScene = make(hero, { parallax: true });
   document.querySelectorAll("canvas.synth").forEach((c) => make(c, {
-    horizon: +c.dataset.horizon || 0, sun: +c.dataset.sun || 0,
+    horizon: +c.dataset.horizon || 0, sun: +c.dataset.sun || 0, sunx: +c.dataset.sunx || 0,
   }));
 
   function make(canvas, opt) {
@@ -37,7 +37,7 @@
 
   function draw() {
     const horizon = horizonY();
-    const cx = w / 2 + mx * 40;
+    const cx = (opt.sunx && w > 700 ? w * opt.sunx : w / 2) + mx * 40;
     ctx.clearRect(0, 0, w, h);
 
     const sky = ctx.createLinearGradient(0, 0, 0, horizon);
@@ -52,7 +52,7 @@
     ctx.globalAlpha = 1;
 
     // sun
-    const R = Math.min(w, h) * (opt.sun || (w < 700 ? 0.34 : 0.26));
+    const R = Math.min(w, h) * (opt.sun ? opt.sun * (opt.sunx && w < 700 ? .55 : 1) : (w < 700 ? 0.34 : 0.26));
     const sy = horizon - R * 0.35 - scene.sunLift;
     const sg = ctx.createLinearGradient(0, sy - R, 0, sy + R);
     sg.addColorStop(0, "#fff1a8"); sg.addColorStop(0.4, "#ffc21a"); sg.addColorStop(0.75, "#ff8a00"); sg.addColorStop(1, "#e2531b");
