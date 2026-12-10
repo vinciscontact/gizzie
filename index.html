@@ -2,91 +2,74 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Gizze Gaming Arena · PS5, PS4 Pro, PS2 &amp; VR Gaming in Mannadi, Chennai</title>
-<meta name="description" content="Gizze Gaming Arena, Mannadi, Chennai. PS5 from ₹149/hr, PS4 Pro from ₹129/hr, PS2 at ₹69, VR from ₹150. Prebook duo & squad slots for exclusive prices and zero waiting." />
-<meta name="theme-color" content="#07020f" />
-<meta property="og:title" content="Gizze Gaming Arena · Play More. Pay Less. Have More Fun." />
-<meta property="og:description" content="PS5, PS4 Pro, PS2 & VR gaming in Mannadi, Chennai. Prebook duo & squad slots for exclusive prices." />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Gizze Gaming Arena · PS5, PS4 Pro, PS2 &amp; VR in Mannadi, Chennai · From ₹30 a head</title>
+<meta name="description" content="Gizze Gaming Arena, Mannadi, Chennai. PS5 and PS4 Pro from ₹30 a head for 4 players, PS2 retro and VR. Book a slot online in 30 seconds and pay at the arena. 400 m from Mannadi Metro." />
+<meta name="theme-color" content="#04060d" />
+<meta property="og:title" content="Gizze Gaming Arena · Mannadi, Chennai" />
+<meta property="og:description" content="PS5, PS4 Pro, PS2 & VR. Squad of 4 from ₹30 each. Book your slot online, pay at the arena." />
 <meta property="og:image" content="assets/logo.png" />
 <meta property="og:type" content="website" />
 <link rel="icon" type="image/png" href="assets/logo-mark.png" />
 <link rel="preconnect" href="https://api.fontshare.com" />
 <link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
+<link rel="preload" as="image" href="assets/logo.webp" />
 <link rel="stylesheet" href="css/style.css" />
-<script>
-  // Animations only switch on when the motion libraries actually load (see main.js).
-  // Until then, everything is visible, so a blocked CDN never hides content.
-  document.documentElement.classList.add("js");
-</script>
+<script>document.documentElement.classList.add("js")</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "EntertainmentBusiness",
   "name": "Gizze Gaming Arena",
-  "slogan": "Play More. Pay Less. Have More Fun.",
+  "image": "assets/logo.png",
   "telephone": "+91-8939307821",
+  "priceRange": "₹30 – ₹599",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "1, Armenian St, Mannadi",
+    "streetAddress": "2nd Floor, 1st Armenian Street, Mannadi",
     "addressLocality": "Chennai",
     "postalCode": "600001",
     "addressRegion": "Tamil Nadu",
     "addressCountry": "IN"
   },
-  "sameAs": ["https://www.instagram.com/gizze.verse/"],
-  "priceRange": "₹69 – ₹799",
-  "amenityFeature": [
-    {"@type": "LocationFeatureSpecification", "name": "Free WiFi", "value": true},
-    {"@type": "LocationFeatureSpecification", "name": "Restroom", "value": true}
-  ]
+  "openingHours": "Mo-Su 10:00-23:00",
+  "sameAs": ["https://www.instagram.com/gizze.verse/"]
 }
 </script>
 </head>
-<body>
+<body class="has-bar">
 
-<!-- ============ PRELOADER ============ -->
-<div class="loader" aria-hidden="true">
-  <div class="loader__inner">
-    <img class="loader__mark" src="assets/logo-mark.png" alt="" width="390" height="390" />
-    <div class="loader__bar"><span></span></div>
-    <div class="loader__count"><span class="loader__num">0</span>%</div>
-    <p class="loader__hint">Loading arena</p>
-  </div>
-</div>
-
-<!-- ============ NAV ============ -->
 <header class="nav" id="nav">
-  <a href="#home" class="nav__logo" aria-label="Gizze Gaming Arena home">
-    <img src="assets/logo.png" alt="Gizze Gaming Arena" width="1124" height="394" />
+  <a href="./" class="nav__logo" aria-label="Gizze Gaming Arena home">
+    <img src="assets/logo-word.webp" alt="Gizze Gaming Arena" width="600" height="198" />
   </a>
   <nav class="nav__links" aria-label="Primary">
-    <a href="#arena">Arena</a>
-    <a href="#pricing">Pricing</a>
-    <a href="#prebook">Prebook</a>
+    <a href="#rates">Rates</a>
+    <a href="#consoles">Consoles</a>
     <a href="shop/">Store</a>
     <a href="#visit">Visit</a>
   </nav>
   <div class="nav__actions">
-    <a href="admin/" class="lock" aria-label="Staff login" title="Staff login">
-      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+    <a href="shop/" class="icon-btn" aria-label="Cart">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></svg>
+      <span class="cart-badge" data-cart-count hidden>0</span>
     </a>
-    <a href="#pricing" class="btn btn--sm btn--hot">Prebook</a>
-    <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span></button>
+    <a href="book/" class="btn btn--sm nav__cta">Book a slot</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span></button>
   </div>
 </header>
 
 <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
   <nav aria-label="Mobile">
-    <a href="#arena"><small>01</small>Arena</a>
-    <a href="#pricing"><small>02</small>Pricing</a>
-    <a href="#prebook"><small>03</small>Prebook</a>
+    <a href="book/"><small>01</small>Book a slot</a>
+    <a href="#rates"><small>02</small>Rates</a>
+    <a href="#consoles"><small>03</small>Consoles</a>
     <a href="shop/"><small>04</small>Store</a>
     <a href="#visit"><small>05</small>Visit</a>
   </nav>
   <div class="mobile-menu__foot">
-    <a href="tel:+918939307821">+91 89393 07821</a>
-    <a href="https://www.instagram.com/gizze.verse/" target="_blank" rel="noopener">@gizze.verse</a>
+    <a class="btn btn--wa btn--block" data-wa>WhatsApp +91 73973 49924</a>
+    <a class="btn btn--ghost btn--block" href="tel:+918939307821">Call +91 89393 07821</a>
   </div>
 </div>
 
@@ -97,448 +80,246 @@
   <canvas class="hero__canvas" aria-hidden="true"></canvas>
   <div class="hero__vignette" aria-hidden="true"></div>
   <div class="hero__content">
-    <p class="chip" data-reveal="fade"><span class="dot"></span>Mannadi, Chennai<span class="chip__more"> &middot; PS5 &middot; PS4 Pro &middot; PS2 &middot; VR</span></p>
-    <h1 class="sr-only">Gizze Gaming Arena</h1>
-    <img class="hero__logo" src="assets/logo.png" alt="" width="1124" height="394" />
-    <p class="hero__tag" data-reveal="hero">
-      <span>Play more.</span> <span>Pay less.</span> <span class="hl">Have more fun.</span>
-    </p>
-    <div class="hero__cta" data-reveal="fade">
-      <a href="#pricing" class="btn btn--hot">Build your slot <span class="arrow">→</span></a>
-      <a href="#arena" class="btn btn--ghost">Explore the arena</a>
+    <p class="hero__chip" data-hero><span class="dot"></span>Mannadi, Chennai<span class="chip__more"> · PS5 · PS4 Pro · PS2 · VR</span></p>
+    <h1 class="sr-only">Gizze Gaming Arena, Mannadi, Chennai</h1>
+    <img class="hero__logo" src="assets/logo.webp" alt="Gizze Gaming Arena" width="640" height="587" fetchpriority="high" data-hero />
+    <p class="hero__tag" data-hero><span>Play more.</span> <span>Pay less.</span> <span class="gold">Have more fun.</span></p>
+    <div class="hero__ctas" data-hero>
+      <a href="book/" class="btn">Book a slot
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="#rates" class="btn btn--ghost">See the rate card</a>
     </div>
   </div>
-  <div class="hero__stats" data-reveal="fade">
-    <div><b>₹<span data-count="129">129</span></b><small>PS4 Pro / hour</small></div>
-    <div><b>₹<span data-count="149">149</span></b><small>PS5 / hour</small></div>
-    <div><b>₹<span data-count="69">69</span></b><small>PS2 / controller</small></div>
-    <div><b>₹<span data-count="150">150</span></b><small>VR / 15 min</small></div>
+  <div class="hero__stats" data-hero>
+    <a href="book/?c=ps5&amp;m=30&amp;p=4"><b>₹30</b><small>PS5 / head</small></a>
+    <a href="book/?c=ps4pro&amp;m=180&amp;p=4"><b>+20 min</b><small>PS4 Pro bonus</small></a>
+    <a href="book/?c=ps2"><b>₹69</b><small>PS2 / controller</small></a>
+    <a href="book/?c=vr&amp;m=15&amp;p=1"><b>₹150</b><small>VR / 15 min</small></a>
   </div>
-  <a href="#drop" class="scroll-cue" aria-label="Scroll down"><span></span></a>
 </section>
 
-<!-- ============ MARQUEE ============ -->
-<div class="marquee" aria-hidden="true">
-  <div class="marquee__track">
-    <span>PS5</span><i>✦</i><span class="y">PS4 Pro</span><i>✦</i><span>PS2 Retro</span><i>✦</i><span class="y">VR Gaming</span><i>✦</i><span>Free WiFi</span><i>✦</i><span class="y">Prebook &amp; Save</span><i>✦</i>
-    <span>PS5</span><i>✦</i><span class="y">PS4 Pro</span><i>✦</i><span>PS2 Retro</span><i>✦</i><span class="y">VR Gaming</span><i>✦</i><span>Free WiFi</span><i>✦</i><span class="y">Prebook &amp; Save</span><i>✦</i>
+<div class="livebar" data-live hidden>
+  <div class="livebar__in">
+    <b class="livebar__title">Next free today</b>
+    <div class="livebar__rows" data-live-rows></div>
   </div>
 </div>
 
-<!-- ============ PRICE DROP ============ -->
-<section class="drop" id="drop">
-  <div class="drop__inner">
-    <p class="eyebrow" data-reveal="lines">Price drop alert</p>
-    <h2 class="drop__title" data-reveal="lines">The longer you play,<br /><span class="hl-y">the more you save.</span></h2>
-    <div class="drop__big">
-      <span class="drop__label">Save up to</span>
-      <span class="drop__num">₹<span class="drop__count" data-count="498">498</span></span>
-      <span class="drop__label">vs our previous pricing</span>
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <span>PS5</span><span>PS4 Pro</span><span>PS2 Retro</span><span>VR</span><span>₹30 a head</span><span>Bonus time on PS4 Pro</span><span>Book online, pay at arena</span>
+    <span>PS5</span><span>PS4 Pro</span><span>PS2 Retro</span><span>VR</span><span>₹30 a head</span><span>Bonus time on PS4 Pro</span><span>Book online, pay at arena</span>
+  </div>
+</div>
+
+<!-- ============ RATES ============ -->
+<section id="rates">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="eyebrow" data-reveal>Price list</p>
+        <h2 class="h2" data-reveal>More players, <span class="gold">less each.</span></h2>
+        <p class="lead" data-reveal>We come here for peace of mind, so the prices shouldn't stress you out. Tap any price to book it.</p>
+      </div>
     </div>
-    <div class="drop__compare">
-      <div class="cmp" data-card>
-        <span class="cmp__k">PS5 · Squad · 3 hrs</span>
-        <span class="cmp__old">₹1197</span><span class="cmp__new">₹799</span>
-        <span class="badge">₹398 saved</span>
+
+    <div class="seg rates__tabs" role="tablist" aria-label="Console" data-rate-tabs>
+      <button role="tab" aria-selected="true" data-c="ps5">PS5</button>
+      <button role="tab" aria-selected="false" data-c="ps4pro">PS4 Pro</button>
+      <button role="tab" aria-selected="false" data-c="ps2">PS2</button>
+      <button role="tab" aria-selected="false" data-c="vr">VR</button>
+    </div>
+
+    <div class="ratecard" data-reveal>
+      <div class="ratecard__scroll"><table class="rt" data-rate-table></table></div>
+      <div class="ratecard__foot"><span data-rate-note>Big number is the total for the group. Small number is per head.</span><a class="gold" href="book/">Check free slots →</a></div>
+    </div>
+
+    <div class="bonus" data-bonus data-reveal>
+      <div class="bonus__label"><b>PS4 Pro bonus time</b><span>Free minutes on every hour you book</span></div>
+      <div class="bonus__card"><small>Book 1 hr</small><b>Play 1 hr 10 min</b><span>+10 min free</span></div>
+      <div class="bonus__card"><small>Book 2 hr</small><b>Play 2 hr 15 min</b><span>+15 min free</span></div>
+      <div class="bonus__card"><small>Book 3 hr</small><b>Play 3 hr 20 min</b><span>+20 min free</span></div>
+    </div>
+    <noscript><p class="lead">PS5 / PS4 Pro, 1 hour: solo ₹100, 2 players ₹150, 3 players ₹210, 4 players ₹240. 3 hours for 4 players: ₹599.</p></noscript>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="band" id="how">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="eyebrow" data-reveal>How booking works</p>
+        <h2 class="h2" data-reveal>Book in <span class="gold">30 seconds.</span></h2>
       </div>
-      <div class="cmp" data-card>
-        <span class="cmp__k">PS4 Pro · Squad · 3 hrs</span>
-        <span class="cmp__old">₹1197</span><span class="cmp__new">₹699</span>
-        <span class="badge">₹498 saved</span>
-      </div>
-      <div class="cmp" data-card>
-        <span class="cmp__k">PS5 · Duo · 3 hrs</span>
-        <span class="cmp__old">₹837</span><span class="cmp__new">₹599</span>
-        <span class="badge">₹238 saved</span>
-      </div>
+      <a href="book/" class="btn" data-reveal>Book a slot</a>
+    </div>
+    <div class="steps" data-reveal>
+      <div class="step"><h3 class="h3">Pick console &amp; time</h3><p>See which slots are free today and for the next two weeks, for 1 to 4 players.</p></div>
+      <div class="step"><h3 class="h3">Get your booking ID</h3><p>Your station is held for you. Send the ID to us on WhatsApp if you want a reminder.</p></div>
+      <div class="step"><h3 class="h3">Walk in, play, pay</h3><p>Show the ID at the counter. Pay by UPI or cash after you play. No advance needed.</p></div>
     </div>
   </div>
 </section>
 
-<!-- ============ ARENA / CONSOLES (horizontal on desktop) ============ -->
-<section class="arena" id="arena">
-  <div class="arena__pin">
-    <div class="arena__head">
-      <p class="eyebrow" data-reveal="lines">The arena</p>
-      <h2 class="h2" data-reveal="lines">Four ways to play.</h2>
+<!-- ============ CONSOLES ============ -->
+<section id="consoles">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="eyebrow" data-reveal>The arena</p>
+        <h2 class="h2" data-reveal>Four ways <span class="gold">to play.</span></h2>
+      </div>
     </div>
-    <div class="arena__track">
-
-      <article class="zone zone--ps5">
-        <div class="zone__body">
-          <p class="zone__num">01 · Console</p>
-          <h3 class="chrome">PS5</h3>
-          <p class="zone__sub">Current-gen titles on big screens with DualSense controllers.</p>
-          <p class="zone__from">Prebook duo &amp; squad from <b>₹229</b></p>
-          <a href="#pricing" class="btn btn--hot btn--sm" data-pick="ps5">Price a PS5 slot →</a>
-        </div>
-        <div class="rates-wrap">
-          <table class="rates">
-            <caption>Walk-in rates</caption>
-            <thead><tr><th scope="col"></th><th scope="col">Solo</th><th scope="col">Duo</th><th scope="col">Squad</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">1 hour</th><td>₹149</td><td>₹249</td><td>₹349</td></tr>
-              <tr><th scope="row">2 hours</th><td>₹269</td><td>₹449</td><td>₹599</td></tr>
-              <tr><th scope="row">3 hours</th><td class="hi">₹379</td><td class="hi">₹599</td><td class="hi">₹799</td></tr>
-            </tbody>
-          </table>
-        </div>
+    <div class="consoles">
+      <article class="console" data-reveal>
+        <span class="console__tag">Most popular</span>
+        <h3>PS5</h3>
+        <p>The latest games in 4K, with DualSense controllers for up to four players.</p>
+        <div class="console__from"><small>4 players, 30 min</small><b>₹30<small> /head</small></b></div>
+        <a href="book/?c=ps5" class="btn btn--sm btn--block">Book PS5</a>
       </article>
-
-      <article class="zone zone--ps4">
-        <div class="zone__body">
-          <p class="zone__num">02 · Console</p>
-          <h3 class="chrome">PS4 <em>Pro</em></h3>
-          <p class="zone__sub">The big back catalogue at the lowest hourly rate in the arena.</p>
-          <p class="zone__from">Prebook duo &amp; squad from <b>₹199</b></p>
-          <a href="#pricing" class="btn btn--cyan btn--sm" data-pick="ps4">Price a PS4 Pro slot →</a>
-        </div>
-        <div class="rates-wrap">
-          <table class="rates">
-            <caption>Walk-in rates</caption>
-            <thead><tr><th scope="col"></th><th scope="col">Solo</th><th scope="col">Duo</th><th scope="col">Squad</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">1 hour</th><td>₹129</td><td>₹219</td><td>₹299</td></tr>
-              <tr><th scope="row">2 hours</th><td>₹229</td><td>₹399</td><td>₹529</td></tr>
-              <tr><th scope="row">3 hours</th><td class="hi">₹329</td><td class="hi">₹549</td><td class="hi">₹699</td></tr>
-            </tbody>
-          </table>
-        </div>
+      <article class="console console--blue" data-reveal>
+        <span class="console__tag">Bonus time</span>
+        <h3>PS4 Pro</h3>
+        <p>Same prices as PS5, plus up to 20 free minutes when you book by the hour.</p>
+        <div class="console__from"><small>Book 3 hr</small><b>+20<small> min free</small></b></div>
+        <a href="book/?c=ps4pro" class="btn btn--sm btn--block btn--blue">Book PS4 Pro</a>
       </article>
-
-      <article class="zone zone--ps2">
-        <div class="zone__body">
-          <p class="zone__num">03 · Retro</p>
-          <h3 class="chrome">PS2</h3>
-          <p class="zone__sub">The classics from the 2000s. Bring up to four friends.</p>
-          <p class="zone__from"><b>₹69</b> per controller, per hour</p>
-          <a href="#pricing" class="btn btn--hot btn--sm" data-pick="ps2">Price a PS2 slot →</a>
-        </div>
-        <div class="rates-wrap">
-          <table class="rates">
-            <caption>Per hour</caption>
-            <tbody>
-              <tr><th scope="row">1 controller</th><td>₹69</td></tr>
-              <tr><th scope="row">2 controllers</th><td>₹138</td></tr>
-              <tr><th scope="row">3 controllers</th><td>₹207</td></tr>
-              <tr><th scope="row">4 controllers</th><td class="hi">₹276</td></tr>
-            </tbody>
-          </table>
-        </div>
+      <article class="console" data-reveal>
+        <span class="console__tag">Retro</span>
+        <h3>PS2</h3>
+        <p>The classics you grew up with. Priced per controller, per hour.</p>
+        <div class="console__from"><small>Per controller</small><b>₹69<small> /hr</small></b></div>
+        <a href="book/?c=ps2" class="btn btn--sm btn--block">Book PS2</a>
       </article>
-
-      <article class="zone zone--vr">
-        <div class="zone__body">
-          <p class="zone__num">04 · Virtual reality</p>
-          <h3 class="chrome">VR</h3>
-          <p class="zone__sub">Standalone headset with hand controllers. Staff set you up.</p>
-          <p class="zone__from">Sessions from <b>₹150</b></p>
-          <a href="#pricing" class="btn btn--gold btn--sm" data-pick="vr">Price a VR session →</a>
-        </div>
-        <div class="rates-wrap">
-          <table class="rates">
-            <caption>Per session</caption>
-            <tbody>
-              <tr><th scope="row">15 minutes</th><td>₹150</td></tr>
-              <tr><th scope="row">30 minutes</th><td>₹249</td></tr>
-              <tr><th scope="row">45 minutes <i class="new">New</i></th><td class="hi">₹349</td></tr>
-            </tbody>
-          </table>
-        </div>
+      <article class="console console--blue" data-reveal>
+        <span class="console__tag">Solo</span>
+        <h3>VR</h3>
+        <p>Step inside the game. 15, 30 or 45-minute sessions on one headset.</p>
+        <div class="console__from"><small>15 minutes</small><b>₹150</b></div>
+        <a href="book/?c=vr" class="btn btn--sm btn--block btn--blue">Book VR</a>
       </article>
-
+    </div>
+    <div class="am-row" data-reveal>
+      <div class="am"><svg viewBox="0 0 24 24"><path d="M5 12.6a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M2 9a15 15 0 0 1 20 0"/><circle cx="12" cy="19.5" r=".8"/></svg>Free WiFi</div>
+      <div class="am"><svg viewBox="0 0 24 24"><path d="M6 11h4M8 9v4M15 12h.01M18 10h.01"/><path d="M17.3 5H6.7a4 4 0 0 0-4 3.6L2 15a3 3 0 0 0 5.2 2.2L9 15h6l1.8 2.2A3 3 0 0 0 22 15l-.7-6.4A4 4 0 0 0 17.3 5Z"/></svg>Comfy group seating</div>
+      <div class="am"><svg viewBox="0 0 24 24"><path d="m12 3 1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2L12 3Z"/></svg>Clean, with restrooms</div>
+      <div class="am"><svg viewBox="0 0 24 24"><path d="M17 8h1a4 4 0 1 1 0 8h-1M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><path d="M6 2v2M10 2v2M14 2v2"/></svg>Snacks &amp; drinks</div>
     </div>
   </div>
 </section>
 
-<!-- ============ SLOT BUILDER ============ -->
-<section class="pricing" id="pricing">
-  <div class="pricing__head">
-    <p class="eyebrow" data-reveal="lines">Slot builder</p>
-    <h2 class="h2" data-reveal="lines">Pick it. Price it. <span class="hl">Prebook it.</span></h2>
-    <p class="lead" data-reveal="lines">Live prices from our current rate card. Prebook a duo or squad slot for the exclusive prebooker price.</p>
-  </div>
-
-  <div class="builder" data-card>
-    <div class="builder__controls">
-      <fieldset class="seg-group">
-        <legend>Console</legend>
-        <div class="seg seg--4" role="radiogroup" data-group="console">
-          <button role="radio" data-val="ps5" aria-checked="true">PS5</button>
-          <button role="radio" data-val="ps4" aria-checked="false">PS4 Pro</button>
-          <button role="radio" data-val="ps2" aria-checked="false">PS2</button>
-          <button role="radio" data-val="vr" aria-checked="false">VR</button>
-        </div>
-      </fieldset>
-
-      <fieldset class="seg-group" data-show="mode">
-        <legend>How you're coming</legend>
-        <div class="seg seg--2" role="radiogroup" data-group="mode">
-          <button role="radio" data-val="walkin" aria-checked="false">Walk-in</button>
-          <button role="radio" data-val="prebook" aria-checked="true">Prebook <i class="tag">Save</i></button>
-        </div>
-      </fieldset>
-
-      <fieldset class="seg-group" data-show="players">
-        <legend data-legend="players">Players</legend>
-        <div class="seg seg--3" role="radiogroup" data-group="players">
-          <button role="radio" data-val="solo" aria-checked="false">Solo<small>1 player</small></button>
-          <button role="radio" data-val="duo" aria-checked="true">Duo<small>2 players</small></button>
-          <button role="radio" data-val="squad" aria-checked="false">Squad<small>3–4 players</small></button>
-        </div>
-        <div class="seg seg--4" role="radiogroup" data-group="controllers" hidden>
-          <button role="radio" data-val="1" aria-checked="false">1</button>
-          <button role="radio" data-val="2" aria-checked="true">2</button>
-          <button role="radio" data-val="3" aria-checked="false">3</button>
-          <button role="radio" data-val="4" aria-checked="false">4</button>
-        </div>
-      </fieldset>
-
-      <fieldset class="seg-group">
-        <legend>Duration</legend>
-        <div class="seg seg--3" role="radiogroup" data-group="duration">
-          <button role="radio" data-val="0" aria-checked="true">1 hour</button>
-          <button role="radio" data-val="1" aria-checked="false">2 hours</button>
-          <button role="radio" data-val="2" aria-checked="false">3 hours</button>
-        </div>
-      </fieldset>
-    </div>
-
-    <div class="builder__out" aria-live="polite">
-      <p class="out__label" data-out="label">PS5 · Duo · 1 hour · Prebook</p>
-      <div class="out__price">
-        <span class="out__old" data-out="old">₹249</span>
-        <span class="out__now">₹<span data-out="price">229</span></span>
+<!-- ============ STORE ============ -->
+<section class="band" id="store" data-store-teaser hidden>
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="eyebrow" data-reveal>Gizze store</p>
+        <h2 class="h2" data-reveal>Gear up, <span class="gold">delivered.</span></h2>
+        <p class="lead" data-reveal>Controllers, headsets and accessories delivered across Chennai. Pay by UPI or cash on delivery.</p>
       </div>
-      <p class="out__save" data-out="save">You save ₹20 by prebooking</p>
-      <p class="out__note" data-out="note">Prebooker perks: no waiting, priority slot.</p>
-      <a class="btn btn--hot btn--block" data-out="cta" href="https://wa.me/918939307821" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></svg>
-        <span data-out="ctaText">Prebook on WhatsApp</span>
-      </a>
-      <a class="out__call" href="tel:+918939307821">or call +91 89393 07821</a>
+      <a href="shop/" class="btn btn--ghost" data-reveal>Shop all</a>
     </div>
-  </div>
-
-  <!-- Full rate card -->
-  <details class="ratecard" data-card>
-    <summary>See the full rate card <span aria-hidden="true">+</span></summary>
-    <div class="ratecard__grid">
-      <div class="rc">
-        <h4>PS5 · Walk-in</h4>
-        <table><thead><tr><th></th><th>Solo</th><th>Duo</th><th>Squad</th></tr></thead>
-          <tbody><tr><th>1 hr</th><td>₹149</td><td>₹249</td><td>₹349</td></tr><tr><th>2 hr</th><td>₹269</td><td>₹449</td><td>₹599</td></tr><tr><th>3 hr</th><td>₹379</td><td>₹599</td><td>₹799</td></tr></tbody></table>
-      </div>
-      <div class="rc rc--hot">
-        <h4>PS5 · Prebook</h4>
-        <table><thead><tr><th></th><th>Duo</th><th>Squad</th></tr></thead>
-          <tbody><tr><th>1 hr</th><td>₹229</td><td>₹329</td></tr><tr><th>2 hr</th><td>₹419</td><td>₹569</td></tr><tr><th>3 hr</th><td>₹569</td><td>₹769</td></tr></tbody></table>
-      </div>
-      <div class="rc rc--cyan">
-        <h4>PS4 Pro · Walk-in</h4>
-        <table><thead><tr><th></th><th>Solo</th><th>Duo</th><th>Squad</th></tr></thead>
-          <tbody><tr><th>1 hr</th><td>₹129</td><td>₹219</td><td>₹299</td></tr><tr><th>2 hr</th><td>₹229</td><td>₹399</td><td>₹529</td></tr><tr><th>3 hr</th><td>₹329</td><td>₹549</td><td>₹699</td></tr></tbody></table>
-      </div>
-      <div class="rc rc--cyan rc--hot">
-        <h4>PS4 Pro · Prebook</h4>
-        <table><thead><tr><th></th><th>Duo</th><th>Squad</th></tr></thead>
-          <tbody><tr><th>1 hr</th><td>₹199</td><td>₹279</td></tr><tr><th>2 hr</th><td>₹379</td><td>₹499</td></tr><tr><th>3 hr</th><td>₹519</td><td>₹669</td></tr></tbody></table>
-      </div>
-      <div class="rc">
-        <h4>PS2</h4>
-        <p class="rc__one"><b>₹69</b> per controller, per hour</p>
-      </div>
-      <div class="rc">
-        <h4>VR Gaming</h4>
-        <table><tbody><tr><th>15 min</th><td>₹150</td></tr><tr><th>30 min</th><td>₹249</td></tr><tr><th>45 min</th><td>₹349</td></tr></tbody></table>
-      </div>
-    </div>
-  </details>
-</section>
-
-<!-- ============ PREBOOK PERKS ============ -->
-<section class="perks" id="prebook">
-  <div class="perks__glow" aria-hidden="true"></div>
-  <div class="perks__head">
-    <p class="eyebrow" data-reveal="lines">For prebookers</p>
-    <h2 class="perks__title" data-reveal="lines">Super rewards.</h2>
-    <p class="lead" data-reveal="lines">Advance booking is open for duo &amp; squad. Solo sessions are walk-in, subject to availability.</p>
-  </div>
-  <div class="perks__grid">
-    <div class="perk" data-card>
-      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg>
-      <h3>No waiting time</h3><p>Your station is ready when you walk in.</p>
-    </div>
-    <div class="perk" data-card>
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>
-      <h3>Separate offer price</h3><p>Save ₹20–₹30 on every duo &amp; squad slot.</p>
-    </div>
-    <div class="perk" data-card>
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 8 4 10h12l4-10-6 4-4-7-4 7-6-4Z"/></svg>
-      <h3>Special priority</h3><p>Prebookers get first call on stations.</p>
-    </div>
-    <div class="perk" data-card>
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>
-      <h3>Limited slots daily</h3><p>Lock yours in before the squad next door does.</p>
-    </div>
-  </div>
-  <div class="perks__cta" data-reveal="fade">
-    <a href="#pricing" class="btn btn--gold">Prebook &amp; save big <span class="arrow">→</span></a>
-  </div>
-</section>
-
-<!-- ============ STORE TEASER ============ -->
-<section class="shop" id="shop">
-  <div class="shop__head">
-    <p class="eyebrow" data-reveal="lines">Gizze store</p>
-    <h2 class="h2" data-reveal="lines">Gear up. <span class="hl-y">Delivered.</span></h2>
-    <p class="lead" data-reveal="lines">Controllers, headsets and accessories, plus the arena menu. Order online and pay by UPI or cash on delivery.</p>
-    <div class="pay" data-reveal="fade">
-      <span class="pay__chip">UPI</span><span class="pay__chip">Cash on delivery</span>
-    </div>
-    <a href="shop/" class="btn btn--hot shop__cta" data-reveal="fade">Enter the store <span class="arrow">→</span></a>
-  </div>
-  <div class="shop__grid">
-    <a class="cat" href="shop/?cat=controllers" data-card>
-      <span class="cat__soon">Shop now →</span>
-      <svg viewBox="0 0 200 200" aria-hidden="true"><use href="#i-pad" /></svg>
-      <h3>Controllers</h3><p>Pads, grips &amp; chargers</p>
-    </a>
-    <a class="cat" href="shop/?cat=headsets" data-card>
-      <span class="cat__soon">Shop now →</span>
-      <svg viewBox="0 0 200 200" aria-hidden="true"><use href="#i-head" /></svg>
-      <h3>Headsets</h3><p>Hear the footsteps first</p>
-    </a>
-    <a class="cat" href="shop/?cat=accessories" data-card>
-      <span class="cat__soon">Shop now →</span>
-      <svg viewBox="0 0 200 200" aria-hidden="true"><use href="#i-bolt" /></svg>
-      <h3>Accessories</h3><p>Cables, stands, skins &amp; more</p>
-    </a>
-    <a class="cat" href="shop/?cat=snacks" data-card>
-      <span class="cat__soon">Arena pickup</span>
-      <svg viewBox="0 0 200 200" aria-hidden="true"><use href="#i-cup" /></svg>
-      <h3>Snacks &amp; drinks</h3><p>Fuel for the long sessions</p>
-    </a>
-  </div>
-</section>
-
-<!-- ============ AMENITIES ============ -->
-<section class="amen">
-  <div class="amen__grid">
-    <div class="am" data-card><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 11h4M8 9v4M15 12h.01M18 10h.01"/><path d="M17.3 5H6.7a4 4 0 0 0-4 3.6L2 15a3 3 0 0 0 5.2 2.2L9 15h6l1.8 2.2A3 3 0 0 0 22 15l-.7-6.4A4 4 0 0 0 17.3 5Z"/></svg><span>Comfy group gaming</span></div>
-    <div class="am" data-card><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2L12 3Z"/><path d="M19 15v4M17 17h4"/></svg><span>Clean &amp; hygienic, with restrooms</span></div>
-    <div class="am" data-card><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.6a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M2 9a15 15 0 0 1 20 0"/><circle cx="12" cy="19.5" r=".8"/></svg><span>Free WiFi</span></div>
-    <div class="am" data-card><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 14v-3a9 9 0 0 1 18 0v3"/><path d="M21 15a2 2 0 0 1-2 2h-1v-6h1a2 2 0 0 1 2 2ZM3 15a2 2 0 0 0 2 2h1v-6H5a2 2 0 0 0-2 2ZM18 17v1a3 3 0 0 1-3 3h-3"/></svg><span>Super friendly staff</span></div>
+    <div class="teaser" data-teaser></div>
   </div>
 </section>
 
 <!-- ============ FAQ ============ -->
-<section class="faq">
-  <div class="faq__head">
-    <p class="eyebrow" data-reveal="lines">Good to know</p>
-    <h2 class="h2" data-reveal="lines">Before you pull up.</h2>
-  </div>
-  <div class="faq__list">
-    <details data-card><summary>Can I prebook as a solo player?</summary><p>Advance booking is open for duo and squad groups. Solo sessions are walk-in, subject to availability.</p></details>
-    <details data-card><summary>How does PS2 pricing work?</summary><p>₹69 per controller, per hour. Two friends for an hour is ₹138.</p></details>
-    <details data-card><summary>How much do I save by prebooking?</summary><p>₹20 on 1-hour slots and ₹30 on 2- and 3-hour slots, on both PS5 and PS4 Pro, for duo and squad.</p></details>
-    <details data-card><summary>How long are VR sessions?</summary><p>15 minutes (₹150), 30 minutes (₹249) or the new 45-minute session (₹349).</p></details>
-    <details data-card><summary>Where do I get the latest offers?</summary><p>Follow <a href="https://www.instagram.com/gizze.verse/" target="_blank" rel="noopener">@gizze.verse</a> on Instagram for offer updates.</p></details>
+<section id="faq">
+  <div class="faq__grid">
+    <div>
+      <p class="eyebrow" data-reveal>Questions</p>
+      <h2 class="h2" data-reveal>Good to <span class="gold">know.</span></h2>
+      <p class="lead" data-reveal>Something else? WhatsApp us on <a class="gold" data-wa="Hi Gizze! I have a question.">+91 73973 49924</a>.</p>
+    </div>
+    <div class="faq__list" data-reveal>
+      <details><summary>Do I have to pay in advance?</summary><p>No. Booking online holds your station. You pay at the counter by UPI or cash.</p></details>
+      <details><summary>How is the price worked out?</summary><p>The price is for the whole group, by console, number of players and duration. Four players on PS5 for an hour is ₹240 in total, which is ₹60 each.</p></details>
+      <details><summary>What is PS4 Pro bonus time?</summary><p>Book a PS4 Pro by the hour and you get extra minutes free: +10 on 1 hour, +15 on 2 hours, +20 on 3 hours.</p></details>
+      <details><summary>What if I'm running late?</summary><p>Your station is held for 15 minutes from the start time. Your session still ends at the booked time, so message us on WhatsApp if you'll be late.</p></details>
+      <details><summary>Can I cancel or change a booking?</summary><p>Yes. WhatsApp us your booking ID and we'll move or cancel it.</p></details>
+      <details><summary>How does PS2 and VR pricing work?</summary><p>PS2 is ₹69 per controller per hour. VR is ₹150 for 15 minutes, ₹249 for 30 and ₹349 for 45.</p></details>
+    </div>
   </div>
 </section>
 
 <!-- ============ VISIT ============ -->
-<section class="visit" id="visit">
-  <div class="visit__info">
-    <p class="eyebrow" data-reveal="lines">Visit the arena</p>
-    <h2 class="visit__title" data-reveal="lines">Level up<br /><span class="hl">in Mannadi.</span></h2>
-    <ul class="visit__list">
-      <li data-card>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.3 7-12a7 7 0 0 0-14 0c0 5.7 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
-        <div><small>Address</small><a href="https://maps.google.com/?q=1+Armenian+St+Mannadi+Chennai+600001" target="_blank" rel="noopener">1, Armenian St, Mannadi, Chennai 600001</a></div>
-      </li>
-      <li data-card>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
-        <div><small>Call / WhatsApp</small><a href="tel:+918939307821">+91 89393 07821</a></div>
-      </li>
-      <li data-card>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/></svg>
-        <div><small>Offer updates</small><a href="https://www.instagram.com/gizze.verse/" target="_blank" rel="noopener">@gizze.verse</a></div>
-      </li>
-    </ul>
+<section class="band" id="visit">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="eyebrow" data-reveal>Find us</p>
+        <h2 class="h2" data-reveal>400 m from <span class="gold">Mannadi Metro.</span></h2>
+      </div>
+    </div>
+    <div class="visit__grid">
+      <div class="visit__info" data-reveal>
+        <div class="visit__row"><small>Address</small><a href="https://maps.google.com/?q=Gizze+Gaming+Arena+Armenian+Street+Mannadi+Chennai" target="_blank" rel="noopener">2nd Floor, 1st Armenian St, Mannadi, Chennai 600001</a></div>
+        <div class="visit__row"><small>Hours</small><span data-hours-long>Every day, 10 AM – 11 PM</span></div>
+        <div class="visit__row"><small>Slot booking (WhatsApp)</small><a data-wa>+91 73973 49924</a></div>
+        <div class="visit__row"><small>Call</small><a href="tel:+918939307821">+91 89393 07821</a></div>
+        <div class="visit__row"><small>Offers</small><a href="https://www.instagram.com/gizze.verse/" target="_blank" rel="noopener">@gizze.verse on Instagram</a></div>
+        <div class="visit__btns">
+          <a class="btn btn--sm" href="https://maps.google.com/?q=Gizze+Gaming+Arena+Armenian+Street+Mannadi+Chennai" target="_blank" rel="noopener">Get directions</a>
+          <a class="btn btn--sm btn--ghost" href="tel:+918939307821">Call now</a>
+        </div>
+      </div>
+      <div class="visit__map" data-reveal>
+        <iframe title="Map to Gizze Gaming Arena" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          src="https://maps.google.com/maps?q=Armenian%20Street%2C%20Mannadi%2C%20Chennai%20600001&z=16&output=embed"></iframe>
+      </div>
+    </div>
   </div>
-  <div class="visit__map" data-card>
-    <iframe title="Map to Gizze Gaming Arena" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-      src="https://maps.google.com/maps?q=Armenian%20Street%2C%20Mannadi%2C%20Chennai%20600001&z=16&output=embed"></iframe>
-  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="final">
+  <h2 class="h2" data-reveal>Your squad's next game night starts here.</h2>
+  <p data-reveal>Book your slot now and pay when you play.</p>
+  <a href="book/" class="btn" data-reveal>Book a slot</a>
+  <div class="final__alt" data-reveal><a data-wa>WhatsApp us</a><a href="tel:+918939307821">Call +91 89393 07821</a></div>
 </section>
 
 </main>
 
-<!-- ============ FOOTER ============ -->
 <footer class="footer">
-  <div class="footer__big" aria-hidden="true">GIZZE</div>
-  <div class="footer__row">
-    <img src="assets/logo.png" alt="Gizze Gaming Arena" class="footer__logo" width="1124" height="394" loading="lazy" />
-    <nav class="footer__links" aria-label="Footer">
-      <a href="#arena">Arena</a><a href="#pricing">Pricing</a><a href="#prebook">Prebook</a><a href="shop/">Store</a><a href="#visit">Visit</a>
-    </nav>
+  <div class="footer__top">
+    <div class="footer__brand">
+      <img src="assets/logo-word.webp" alt="Gizze Gaming Arena" width="600" height="198" loading="lazy" />
+      <p>PS5, PS4 Pro, PS2 and VR gaming in Mannadi, Chennai.</p>
+    </div>
+    <div class="footer__cols">
+      <div><h4>Play</h4><a href="book/">Book a slot</a><a href="#rates">Rates</a><a href="#consoles">Consoles</a></div>
+      <div><h4>Shop</h4><a href="shop/">Store</a><a href="shop/checkout.html">Checkout</a></div>
+      <div><h4>Contact</h4><a data-wa>WhatsApp</a><a href="tel:+918939307821">Call</a><a href="https://www.instagram.com/gizze.verse/" target="_blank" rel="noopener">Instagram</a></div>
+    </div>
   </div>
   <div class="footer__bottom">
-    <span>© <span data-year>2026</span> Gizze Gaming Arena. Play more. Pay less. Have more fun.</span>
-    <span class="footer__credit">
-      Designed by <a href="#" class="vincis">The Vincis</a>
-      <a href="admin/" class="lock lock--sm" aria-label="Staff login" title="Staff login">
-        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
-      </a>
-    </span>
+    <span>© <span data-year>2026</span> Gizze Gaming Arena · Designed by <b>The Vincis</b></span>
+    <a href="arena/" class="footer__lock" aria-label="Staff login">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Arena
+    </a>
   </div>
 </footer>
 
-<!-- Mobile sticky CTA -->
-<a href="#pricing" class="sticky-cta">Prebook · save up to ₹30</a>
+<div class="actionbar" data-actionbar>
+  <a href="book/" class="btn">Book a slot</a>
+  <a class="icon-btn" data-wa aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+  </a>
+  <a class="icon-btn" href="tel:+918939307821" aria-label="Call">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+  </a>
+</div>
 
-<!-- ============ SVG SYMBOLS ============ -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <linearGradient id="g-neon" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ff3cc7" /><stop offset="1" stop-color="#8b2cff" />
-    </linearGradient>
-    <linearGradient id="g-gold" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ffe066" /><stop offset="1" stop-color="#ff8a00" />
-    </linearGradient>
-  </defs>
-  <symbol id="i-pad" viewBox="0 0 200 200">
-    <path d="M58 62h84c22 0 34 14 40 38l10 42c4 18-14 30-28 18l-22-22H58l-22 22c-14 12-32 0-28-18l10-42c6-24 18-38 40-38Z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round" />
-    <path d="M62 92v28M48 106h28" stroke="currentColor" stroke-width="7" stroke-linecap="round" />
-    <circle cx="136" cy="94" r="6" fill="currentColor" /><circle cx="152" cy="108" r="6" fill="currentColor" /><circle cx="120" cy="108" r="6" fill="currentColor" /><circle cx="136" cy="122" r="6" fill="currentColor" />
-    <circle cx="84" cy="128" r="9" fill="none" stroke="currentColor" stroke-width="5" /><circle cx="116" cy="128" r="9" fill="none" stroke="currentColor" stroke-width="5" />
-  </symbol>
-  <symbol id="i-vr" viewBox="0 0 200 200">
-    <path d="M30 78c0-12 10-20 22-20h96c12 0 22 8 22 20v40c0 12-10 20-22 20h-26l-12-18c-4-6-16-6-20 0l-12 18H52c-12 0-22-8-22-20Z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round" />
-    <path d="M30 92H14M170 92h16" stroke="currentColor" stroke-width="6" stroke-linecap="round" />
-    <path d="M52 78h96" stroke="currentColor" stroke-width="4" stroke-linecap="round" opacity=".5" />
-  </symbol>
-  <symbol id="i-head" viewBox="0 0 200 200">
-    <path d="M40 120v-20a60 60 0 0 1 120 0v20" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" />
-    <rect x="28" y="110" width="30" height="50" rx="12" fill="none" stroke="currentColor" stroke-width="6" />
-    <rect x="142" y="110" width="30" height="50" rx="12" fill="none" stroke="currentColor" stroke-width="6" />
-    <path d="M58 150c0 14 14 20 30 20h10" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" />
-  </symbol>
-  <symbol id="i-bolt" viewBox="0 0 200 200">
-    <path d="M112 20 48 112h46l-10 68 68-96h-48Z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round" />
-  </symbol>
-  <symbol id="i-cup" viewBox="0 0 200 200">
-    <path d="M56 70h88l-10 104H66Z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round" />
-    <path d="M48 70h104M100 70l12-44 22-6" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
-    <path d="M62 110h76" stroke="currentColor" stroke-width="4" opacity=".5" />
-  </symbol>
-</svg>
-
+<script src="js/config.js"></script>
+<script src="js/core.js"></script>
+<script src="js/hero.js" defer></script>
+<script src="js/home.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js" defer></script>
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js" defer></script>
-<script src="js/main.js" defer></script>
+<script src="js/motion.js" defer></script>
 </body>
 </html>

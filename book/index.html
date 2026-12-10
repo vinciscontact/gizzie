@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Book a slot · Gizze Gaming Arena, Mannadi</title>
+<meta name="description" content="Book a PS5, PS4 Pro, PS2 or VR slot at Gizze Gaming Arena, Mannadi, Chennai. See live availability and pay at the arena." />
+<meta name="theme-color" content="#04060d" />
+<link rel="icon" type="image/png" href="../assets/logo-mark.png" />
+<link rel="preconnect" href="https://api.fontshare.com" />
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../css/style.css" />
+<link rel="stylesheet" href="../css/book.css" />
+</head>
+<body class="bookpage">
+
+<header class="nav nav--solid" id="nav">
+  <a href="../" class="nav__logo" aria-label="Gizze Gaming Arena home">
+    <img src="../assets/logo-word.webp" alt="Gizze Gaming Arena" width="600" height="198" />
+  </a>
+  <nav class="nav__links" aria-label="Primary">
+    <a href="../#rates">Rates</a>
+    <a href="./" class="is-active" aria-current="page">Book</a>
+    <a href="../shop/">Store</a>
+    <a href="../#visit">Visit</a>
+  </nav>
+  <div class="nav__actions">
+    <a class="icon-btn" data-wa aria-label="WhatsApp us">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+    </a>
+    <a class="icon-btn" href="tel:+918939307821" aria-label="Call us">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+    </a>
+  </div>
+</header>
+
+<main class="bk">
+  <div class="bk__head">
+    <p class="eyebrow">Book a slot</p>
+    <h1 class="h2">Pick it. <span class="gold">Play it.</span></h1>
+    <p class="lead">Live availability. No advance payment, you pay at the arena.</p>
+  </div>
+
+  <form class="bk__grid" data-form novalidate>
+    <div class="bk__steps">
+
+      <fieldset class="bk__step">
+        <legend><span>1</span>Console</legend>
+        <div class="seg seg--4" role="radiogroup" aria-label="Console" data-pick="console">
+          <button type="button" role="radio" data-v="ps5" aria-checked="true">PS5<small>from ₹30/head</small></button>
+          <button type="button" role="radio" data-v="ps4pro" aria-checked="false">PS4 Pro<small>+ bonus time</small></button>
+          <button type="button" role="radio" data-v="ps2" aria-checked="false">PS2<small>₹69/controller</small></button>
+          <button type="button" role="radio" data-v="vr" aria-checked="false">VR<small>from ₹150</small></button>
+        </div>
+      </fieldset>
+
+      <fieldset class="bk__step" data-players-step>
+        <legend><span>2</span><b data-players-label>Players</b></legend>
+        <div class="seg seg--4" role="radiogroup" aria-label="Players" data-pick="players"></div>
+      </fieldset>
+
+      <fieldset class="bk__step">
+        <legend><span data-n="3">3</span>How long</legend>
+        <div class="seg seg--4" role="radiogroup" aria-label="Duration" data-pick="minutes"></div>
+      </fieldset>
+
+      <fieldset class="bk__step">
+        <legend><span data-n="4">4</span>Day</legend>
+        <div class="days" role="radiogroup" aria-label="Day" data-days></div>
+      </fieldset>
+
+      <fieldset class="bk__step">
+        <legend><span data-n="5">5</span>Start time</legend>
+        <div class="slots" data-slots aria-live="polite"></div>
+        <p class="bk__hint" data-slots-hint></p>
+      </fieldset>
+
+      <fieldset class="bk__step" data-details>
+        <legend><span data-n="6">6</span>Your details</legend>
+        <div class="bk__fields">
+          <label class="field"><span>Name</span><input name="name" autocomplete="name" required maxlength="60" /><em class="field__err"></em></label>
+          <label class="field"><span>Mobile number</span><input name="phone" type="tel" inputmode="numeric" autocomplete="tel-national" required maxlength="14" placeholder="10-digit mobile" /><em class="field__err"></em></label>
+          <label class="field bk__note"><span>Note <small>(optional)</small></span><input name="notes" maxlength="200" placeholder="Game you want ready, birthday, etc." /></label>
+        </div>
+      </fieldset>
+    </div>
+
+    <aside class="bk__sum" data-sum>
+      <p class="bk__sumtitle">Your booking</p>
+      <dl>
+        <div><dt>Console</dt><dd data-s="console">PS5</dd></div>
+        <div><dt>Players</dt><dd data-s="players">2</dd></div>
+        <div><dt>Duration</dt><dd data-s="minutes">1 hr</dd></div>
+        <div><dt>When</dt><dd data-s="when">Pick a time</dd></div>
+      </dl>
+      <div class="bk__price">
+        <span>Total at the arena</span>
+        <b data-s="total">₹150</b>
+        <small data-s="each"></small>
+      </div>
+      <p class="bk__bonus" data-s="bonus" hidden></p>
+      <button class="btn btn--block" type="submit" data-submit>Confirm booking</button>
+      <p class="bk__fine">No payment now. Your station is held for 15 minutes from the start time.</p>
+    </aside>
+  </form>
+
+</main>
+
+<!-- mobile summary bar -->
+<div class="bk__bar" data-bar>
+  <div><b data-bar-total>₹150</b><small data-bar-when>Pick a time</small></div>
+  <button class="btn" type="button" data-bar-go>Continue</button>
+</div>
+
+<!-- success -->
+<dialog class="done" data-done aria-labelledby="doneTitle">
+  <div class="done__in">
+    <p class="eyebrow">Booked</p>
+    <h2 class="h2" id="doneTitle">See you <span class="gold" data-d="day">today</span>.</h2>
+    <div class="done__id"><small>Booking ID</small><b data-d="id">GB000000-XXXX</b></div>
+    <dl class="done__list">
+      <div><dt>Console</dt><dd data-d="console"></dd></div>
+      <div><dt>Time</dt><dd data-d="time"></dd></div>
+      <div><dt>Players</dt><dd data-d="players"></dd></div>
+      <div><dt>Pay at arena</dt><dd data-d="amount"></dd></div>
+    </dl>
+    <p class="done__note">Show this ID at the counter. Screenshot it, or send it to us on WhatsApp for a reminder.</p>
+    <div class="done__btns">
+      <a class="btn btn--wa btn--block" data-d="wa" target="_blank" rel="noopener">Send to WhatsApp</a>
+      <a class="btn btn--ghost btn--block" href="https://maps.google.com/?q=Gizze+Gaming+Arena+Armenian+Street+Mannadi+Chennai" target="_blank" rel="noopener">Directions</a>
+      <button class="btn btn--ghost btn--block" type="button" data-again>Book another</button>
+    </div>
+  </div>
+</dialog>
+
+<script src="../js/config.js"></script>
+<script src="../js/core.js"></script>
+<script src="../js/book.js"></script>
+</body>
+</html>

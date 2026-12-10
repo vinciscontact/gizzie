@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Checkout · Gizze Store</title>
 <meta name="robots" content="noindex" />
-<meta name="theme-color" content="#07020f" />
+<meta name="theme-color" content="#04060d" />
 <link rel="icon" type="image/png" href="../assets/logo-mark.png" />
 <link rel="preconnect" href="https://api.fontshare.com" />
 <link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
@@ -14,29 +14,28 @@
 </head>
 <body class="store">
 
-<header class="nav is-scrolled" id="nav">
+<header class="nav nav--solid" id="nav">
   <a href="../" class="nav__logo" aria-label="Gizze Gaming Arena home">
-    <img src="../assets/logo.png" alt="Gizze Gaming Arena" width="1124" height="394" />
+    <img src="../assets/logo-word.webp" alt="Gizze Gaming Arena" width="600" height="198" />
   </a>
-  <div class="nav__actions">
-    <a href="./" class="btn btn--ghost btn--sm">← Back to store</a>
+  <div class="nav__actions" style="margin-left:auto">
+    <a href="./" class="btn btn--ghost btn--sm">← Store</a>
   </div>
 </header>
 
 <main class="checkout">
   <!-- Empty cart -->
   <section class="co-empty" data-co-empty hidden>
-    <svg viewBox="0 0 200 200" aria-hidden="true"><use href="#i-pad" /></svg>
     <h1 class="h2">Cart's empty.</h1>
     <p class="lead">Add some gear before checking out.</p>
-    <a href="./" class="btn btn--hot">Browse the store →</a>
+    <a href="./" class="btn">Browse the store →</a>
   </section>
 
   <!-- Checkout form -->
   <section class="co" data-co hidden>
     <div class="co__head">
       <p class="eyebrow">Checkout</p>
-      <h1 class="h2">Almost <span class="hl">yours.</span></h1>
+      <h1 class="h2">Almost <span class="gold">yours.</span></h1>
     </div>
 
     <div class="co__grid">
@@ -113,7 +112,8 @@
           </div>
         </fieldset>
 
-        <button class="btn btn--hot btn--block co__submit" type="submit">Place order · <span data-total-btn>₹0</span></button>
+        <p class="co-error" data-co-error role="alert" hidden></p>
+        <button class="btn btn--block co__submit" type="submit">Place order · <span data-total-btn>₹0</span></button>
         <p class="co-fine">By placing the order you agree to be contacted on WhatsApp or phone to confirm it.</p>
       </form>
 
@@ -136,7 +136,7 @@
     <div class="done__card">
       <div class="done__tick" aria-hidden="true"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="m15 27 7 7 15-16"/></svg></div>
       <p class="eyebrow">Order placed</p>
-      <h1 class="done__title">GG! <span class="hl">Order <span data-done-id></span></span></h1>
+      <h1 class="done__title">Order <span class="gold" data-done-id></span></h1>
       <p class="lead" data-done-lead></p>
 
       <div class="done__step done__step--wa">
@@ -150,7 +150,7 @@
       <div class="done__step done__upi" data-upi-block hidden>
         <p class="done__amt">Pay <b data-upi-amt>₹0</b> by UPI</p>
         <div class="upi-qr" data-upi-qr></div>
-        <a class="btn btn--gold btn--block" data-upi-link>Open UPI app</a>
+        <a class="btn  btn--block" data-upi-link>Open UPI app</a>
         <p class="upi-id">UPI ID: <b data-upi-id></b> <button type="button" class="copy" data-copy-upi>Copy</button></p>
         <form class="utr" data-utr-form>
           <label class="field">
@@ -171,39 +171,17 @@
   </section>
 </main>
 
-<footer class="footer footer--slim">
+<footer class="footer">
   <div class="footer__bottom">
     <span>Questions? Call <a href="tel:+918939307821">+91 89393 07821</a></span>
-    <span class="footer__credit">Designed by <span class="vincis">The Vincis</span></span>
+    <span>Designed by <b>The Vincis</b></span>
   </div>
 </footer>
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-pad" viewBox="0 0 200 200">
-    <path d="M58 62h84c22 0 34 14 40 38l10 42c4 18-14 30-28 18l-22-22H58l-22 22c-14 12-32 0-28-18l10-42c6-24 18-38 40-38Z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round" />
-    <path d="M62 92v28M48 106h28" stroke="currentColor" stroke-width="7" stroke-linecap="round" />
-    <circle cx="136" cy="94" r="6" fill="currentColor" /><circle cx="152" cy="108" r="6" fill="currentColor" /><circle cx="120" cy="108" r="6" fill="currentColor" /><circle cx="136" cy="122" r="6" fill="currentColor" />
-    <circle cx="84" cy="128" r="9" fill="none" stroke="currentColor" stroke-width="5" /><circle cx="116" cy="128" r="9" fill="none" stroke="currentColor" stroke-width="5" />
-  </symbol>
-  <symbol id="i-head" viewBox="0 0 200 200">
-    <path d="M40 120v-20a60 60 0 0 1 120 0v20" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" />
-    <rect x="28" y="110" width="30" height="50" rx="12" fill="none" stroke="currentColor" stroke-width="6" />
-    <rect x="142" y="110" width="30" height="50" rx="12" fill="none" stroke="currentColor" stroke-width="6" />
-    <path d="M58 150c0 14 14 20 30 20h10" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" />
-  </symbol>
-  <symbol id="i-bolt" viewBox="0 0 200 200">
-    <path d="M112 20 48 112h46l-10 68 68-96h-48Z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round" />
-  </symbol>
-  <symbol id="i-cup" viewBox="0 0 200 200">
-    <path d="M56 70h88l-10 104H66Z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round" />
-    <path d="M48 70h104M100 70l12-44 22-6" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
-    <path d="M62 110h76" stroke="currentColor" stroke-width="4" opacity=".5" />
-  </symbol>
-</svg>
-
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
-<script src="../js/catalog.js" defer></script>
-<script src="../js/store.js" defer></script>
+<script src="../js/config.js"></script>
+<script src="../js/core.js"></script>
 <script src="../js/checkout.js" defer></script>
 </body>
 </html>
+
