@@ -5,7 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>Arena · Gizze staff</title>
 <meta name="robots" content="noindex, nofollow" />
-<meta name="theme-color" content="#04060d" />
+<meta name="theme-color" content="#000000" />
+<meta name="color-scheme" content="light dark" />
+<script src="../js/arena-theme.js"></script>
 <link rel="icon" type="image/png" href="../assets/logo-mark.png" />
 <link rel="preconnect" href="https://api.fontshare.com" />
 <link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=satoshi@400,500,700&display=swap" rel="stylesheet" />
@@ -29,6 +31,7 @@
       <button type="button" data-mode="reset">Forgot password</button>
     </div>
     <a class="login__back" href="../">← Back to site</a>
+    <div data-theme-switch></div>
   </form>
 </section>
 
@@ -55,6 +58,7 @@
       <a href="#settings" data-view="settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1Z"/></svg><span>Settings</span></a>
     </nav>
     <div class="side__me">
+      <div data-theme-switch></div>
       <small data-me></small>
       <button type="button" data-signout>Sign out</button>
     </div>
@@ -63,7 +67,7 @@
   <main class="main">
     <header class="top">
       <h1 class="top__title" data-title>Dashboard</h1>
-      <div class="top__actions" data-actions></div>
+      <div class="top__actions"><div data-theme-switch></div><div class="top__actions" data-actions></div></div>
     </header>
     <div class="view" data-viewport></div>
   </main>
